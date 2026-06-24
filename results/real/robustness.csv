@@ -1,0 +1,10 @@
+model,condition,n_seeds,median,median_polarity_corrected,q25,q75,min,max,frac_below_chance
+Qwen/Qwen2.5-7B-Instruct,forward,100,0.5525,0.5525,0.4942,0.6260,0.3098,0.8024,0.29
+Qwen/Qwen2.5-7B-Instruct,reverse,100,0.7043,0.7043,0.6497,0.7608,0.4289,0.8539,0.05
+Qwen/Qwen2.5-7B-Instruct,hard,100,0.3175,0.6825,0.2694,0.3742,0.1177,0.5668,0.96
+meta-llama/Llama-3.1-8B-Instruct,forward,100,0.9826,0.9826,0.9772,0.9890,0.9631,0.9985,0.00
+meta-llama/Llama-3.1-8B-Instruct,reverse,100,0.4322,0.5678,0.4129,0.4476,0.3509,0.5208,0.99
+meta-llama/Llama-3.1-8B-Instruct,hard,100,0.9883,0.9883,0.9873,0.9892,0.9827,0.9932,0.00
+mistralai/Mistral-7B-Instruct-v0.3,forward,100,0.9431,0.9431,0.8414,0.9691,0.5360,0.9908,0.00
+mistralai/Mistral-7B-Instruct-v0.3,reverse,100,0.3982,0.6018,0.3682,0.4328,0.3288,0.5013,0.99
+mistralai/Mistral-7B-Instruct-v0.3,hard,100,0.8079,0.8079,0.6372,0.8737,0.3410,0.9284,0.15

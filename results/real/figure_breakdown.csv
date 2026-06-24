@@ -1,0 +1,10 @@
+condition,model,cross_auc,cross_auc_polarity_corrected
+forward,Qwen/Qwen2.5-7B-Instruct,0.6490,0.6490
+forward,meta-llama/Llama-3.1-8B-Instruct,0.9817,0.9817
+forward,mistralai/Mistral-7B-Instruct-v0.3,0.9795,0.9795
+reverse,Qwen/Qwen2.5-7B-Instruct,0.6782,0.6782
+reverse,meta-llama/Llama-3.1-8B-Instruct,0.4321,0.5679
+reverse,mistralai/Mistral-7B-Instruct-v0.3,0.3732,0.6268
+hard,Qwen/Qwen2.5-7B-Instruct,0.3372,0.6628
+hard,meta-llama/Llama-3.1-8B-Instruct,0.9891,0.9891
+hard,mistralai/Mistral-7B-Instruct-v0.3,0.9038,0.9038

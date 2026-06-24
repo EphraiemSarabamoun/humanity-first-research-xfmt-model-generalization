@@ -1,0 +1,11 @@
+model,train_format,eval_format,weighted_sign_agreement,n_format_bound,n_consistent,n_inverted,observed_transfer_auc
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,-0.3056,29,10,11,0.6490
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,0.3797,28,15,7,0.3372
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,0.2416,25,13,12,0.6782
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,0.3628,14,27,9,0.9817
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,0.5873,21,25,4,0.9891
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,0.4091,16,26,8,0.4321
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,0.4974,26,17,7,0.9795
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,-0.0357,26,13,11,0.9038
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,0.3065,21,21,8,0.3732
+# spearman_rho_agreement_vs_auc,0.3000,over,9,conditions

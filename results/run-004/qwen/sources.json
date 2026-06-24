@@ -1,0 +1,7 @@
+{
+  "metrics": {
+    "*AUC*": {"csv": "curve.csv"},
+    "*": {"csv": "analysis_points.csv"}
+  },
+  "per_example": ["analysis_points.csv", "eval_points.jsonl"]
+}

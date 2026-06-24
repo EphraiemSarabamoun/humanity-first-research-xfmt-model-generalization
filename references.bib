@@ -1,0 +1,195 @@
+% Reference store for the xfmt model-generalization project.
+% Every arxiv id below was verified against the arxiv API on 2026-06-13 (title
+% fuzzy-match against the fetched arxiv title; see tools/verify/verify_run.py).
+% The `annote` field is the "why we cite" line (citation-discipline convention).
+% Never let an unverified arxiv id in.
+
+@misc{azaria2023internal,
+  title         = {The Internal State of an LLM Knows When It's Lying},
+  author        = {Amos Azaria and Tom Mitchell},
+  year          = {2023},
+  eprint        = {2304.13734},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Shows a model's hidden activations linearly encode whether its own statement is true or false. The clearest precedent that an internal error signal exists; we ask whether a readout of that signal transports across statement formats and across model families.}
+}
+
+@misc{burns2022discovering,
+  title         = {Discovering Latent Knowledge in Language Models Without Supervision},
+  author        = {Collin Burns and Haotian Ye and Dan Klein and Jacob Steinhardt},
+  year          = {2022},
+  eprint        = {2212.03827},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {CCS recovers a truth direction from contrastive activations without labels. Motivates the question of whether the truth/error representation is shared or domain-specific, which our transfer test probes behaviorally.}
+}
+
+@misc{marks2023geometry,
+  title         = {The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets},
+  author        = {Samuel Marks and Max Tegmark},
+  year          = {2023},
+  eprint        = {2310.06824},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  annote        = {Finds linear true/false structure but reports that truth directions generalize unevenly across datasets and topics. Directly relevant: format-specificity of a token-level readout is the behavioral echo of their representational topic-specificity, and we test whether that echo repeats across three model families and in both training directions.}
+}
+
+@misc{kadavath2022language,
+  title         = {Language Models (Mostly) Know What They Know},
+  author        = {Saurav Kadavath and Tom Conerly and Amanda Askell and others},
+  year          = {2022},
+  eprint        = {2207.05221},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Models can self-evaluate the probability their answers are correct (P(IK)), with calibration that varies by task. Frames the self-knowledge our probe reads out, and its task-dependence anticipates the format-specificity we measure.}
+}
+
+@misc{guo2017calibration,
+  title         = {On Calibration of Modern Neural Networks},
+  author        = {Chuan Guo and Geoff Pleiss and Yu Sun and Kilian Q. Weinberger},
+  year          = {2017},
+  eprint        = {1706.04599},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  annote        = {Establishes that a network's raw confidence is not its accuracy and that calibration shifts under distribution change. Grounds our choice to read error awareness with a trained probe rather than the model's bare commitment probability, and why a probe calibrated on one format need not hold on another.}
+}
+
+@misc{lin2022teaching,
+  title         = {Teaching Models to Express Their Uncertainty in Words},
+  author        = {Stephanie Lin and Jacob Hilton and Owain Evans},
+  year          = {2022},
+  eprint        = {2205.14334},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Models can verbalize calibrated uncertainty, an alternative readout of the same self-knowledge our token-level probe extracts. Cited to place our commitment-channel readout among the family of self-knowledge readouts whose cross-domain portability is the open question.}
+}
+
+@misc{kuhn2023semantic,
+  title         = {Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation},
+  author        = {Lorenz Kuhn and Yarin Gal and Sebastian Farquhar},
+  year          = {2023},
+  eprint        = {2302.09664},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {A deployable error and hallucination detector built on output-distribution uncertainty. Cited as a representative cheap error detector whose qualification, like our probe's, must be checked on the deployed distribution rather than assumed to transfer.}
+}
+
+@misc{manakul2023selfcheckgpt,
+  title         = {SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models},
+  author        = {Potsawee Manakul and Adian Liusie and Mark J. F. Gales},
+  year          = {2023},
+  eprint        = {2303.08896},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Black-box, sampling-based detection of model errors at deployment time. Cited as the deployment context our result speaks to: a detector that scores well in one regime can silently fail in another, which is exactly the portability hazard we quantify.}
+}
+
+@misc{li2023inference,
+  title         = {Inference-Time Intervention: Eliciting Truthful Answers from a Language Model},
+  author        = {Kenneth Li and Oam Patel and Fernanda Vi{\'e}gas and Hanspeter Pfister and Martin Wattenberg},
+  year          = {2023},
+  eprint        = {2306.03341},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  annote        = {Identifies and steers truth-related directions in activation space, evidence the internal signal is both real and manipulable. The activation-level counterpart to our output-level readout; we cite it when proposing the activation analogue of the transfer test as the natural next experiment.}
+}
+
+@misc{zou2023representation,
+  title         = {Representation Engineering: A Top-Down Approach to AI Transparency},
+  author        = {Andy Zou and Long Phan and Sarah Chen and others},
+  year          = {2023},
+  eprint        = {2310.01405},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  annote        = {Reads and controls high-level concepts including truthfulness directly from representations. Cited as the representation-level program our cheap output-channel probe shadows, and as the place where the (model, format, task) triple-dependence we find should be tested at the activation level.}
+}
+
+@misc{belinkov2022probing,
+  title         = {Probing Classifiers: Promises, Shortcomings, and Advances},
+  author        = {Yonatan Belinkov},
+  year          = {2022},
+  eprint        = {2102.12452},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Methodological grounding for probing and its central caveat: a probe reads correlations that need not reflect a transferable, causal representation. Our below-chance inversions are a concrete instance of a probe riding format-specific correlations that flip under distribution shift.}
+}
+
+@misc{yin2023llms,
+  title         = {Do Large Language Models Know What They Don't Know?},
+  author        = {Zhangyue Yin and Qiushi Sun and Qipeng Guo and Jiawen Wu and Xipeng Qiu and Xuanjing Huang},
+  year          = {2023},
+  eprint        = {2305.18153},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Finds self-knowledge present but uneven across question types. Reinforces that the error signal we read varies with content, the variation our cross-format and difficulty arms make quantitative.}
+}
+
+@misc{turpin2023language,
+  title         = {Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting},
+  author        = {Miles Turpin and Julian Michael and Ethan Perez and Samuel R. Bowman},
+  year          = {2023},
+  eprint        = {2305.04388},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Shows a gap between what a model states and what drives its output, motivating cheap behavioral error readouts that do not depend on the model's self-report. Cited in framing why a deployment-time error monitor is wanted and why its reliability cannot be taken on faith.}
+}
+
+@misc{lin2021truthfulqa,
+  title         = {TruthfulQA: Measuring How Models Mimic Human Falsehoods},
+  author        = {Stephanie Lin and Jacob Hilton and Owain Evans},
+  year          = {2021},
+  eprint        = {2109.07958},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Truthfulness varies sharply by topic category. A population-level precedent for the category-dependence our probe-portability result expresses at the level of a single transferable readout.}
+}
+
+@misc{ji2023survey,
+  title         = {Survey of Hallucination in Natural Language Generation},
+  author        = {Ziwei Ji and Nayeon Lee and Rita Frieske and others},
+  year          = {2022},
+  eprint        = {2202.03629},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Frames the deployment problem our probe addresses, detecting model errors before they reach a user, and surveys why detectors are brittle. Cited to situate cheap error probing within the broader error-detection literature.}
+}
+
+@misc{gulrajani2020search,
+  title         = {In Search of Lost Domain Generalization},
+  author        = {Ishaan Gulrajani and David Lopez-Paz},
+  year          = {2020},
+  eprint        = {2007.01434},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  annote        = {Shows that across many domain-generalization methods, none reliably beats plain training and that careful evaluation is what separates real gains from artifacts. Our transfer test is a domain-generalization problem for error probes, and our finding that portability is not predictable from training-time statistics echoes their cautionary result.}
+}
+
+@misc{grattafiori2024llama,
+  title         = {The Llama 3 Herd of Models},
+  author        = {Aaron Grattafiori and Abhimanyu Dubey and Abhinav Jauhri and others},
+  year          = {2024},
+  eprint        = {2407.21783},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  annote        = {Documents the Llama 3.1 8B Instruct model we probe. Cited as the source of the second model family under test; its training pipeline differs from Qwen's, which is what makes the replication informative.}
+}
+
+@misc{qwen2025qwen25,
+  title         = {Qwen2.5 Technical Report},
+  author        = {Qwen Team},
+  year          = {2024},
+  eprint        = {2412.15115},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Documents the Qwen2.5 7B Instruct model of the original study. Cited as the documentation of the model whose published numbers we re-execute and compare against.}
+}
+
+@misc{jiang2023mistral,
+  title         = {Mistral 7B},
+  author        = {Albert Q. Jiang and Alexandre Sablayrolles and Arthur Mensch and Chris Bamford and Devendra Singh Chaplot and Diego de las Casas and Florian Bressand and Gianna Lengyel and Guillaume Lample and Lucile Saulnier and L\'elio Renard Lavaud and Marie-Anne Lachaux and Pierre Stock and Teven Le Scao and Thibaut Lavril and Thomas Wang and Timoth\'ee Lacroix and William El Sayed},
+  year          = {2023},
+  eprint        = {2310.06825},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  annote        = {Documents the Mistral 7B family; v0.3 is the third model family in our comparison, chosen for a disjoint pretraining recipe and a 32k SentencePiece vocabulary that stresses the token-level feature selection.}
+}

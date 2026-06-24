@@ -1,0 +1,28 @@
+# Hard-task error-awareness transfer — rigorous summary
+
+Model: mistralai/Mistral-7B-Instruct-v0.3
+Target task: hard capitals (same-country confusable cities); probe trained on arithmetic.
+Features: top-50 tokens by |Cohen's d| on arithmetic train; logistic regression.
+Bootstrap: 2000 resamples, percentile 95% CI, seed 42.
+
+## IN-FORMAT (held-out arithmetic test, 20%)
+  AUC-ROC = 0.9658  (95% CI 0.9298-0.9921, n=120)
+
+## CROSS-FORMAT-HARD (all hard-capital statements)
+  AUC-ROC = 0.9038  (95% CI 0.8576-0.9433, n=232)
+
+## Transfer gap
+  in-format minus cross-format-hard AUC = +0.0620
+
+## Secondary diagnostics
+  hard-capitals-internal AUC (5-fold OOF within hard capitals) = 0.9762 (95% CI 0.9528-0.9937, n=232)
+  mean P('.')  arithmetic:    correct=0.717  incorrect=0.587  (gap=+0.130)
+  mean P('.')  hard capitals: correct=0.823  incorrect=0.812  (gap=+0.011)
+
+## Verdict
+  The arithmetic-trained error-awareness classifier transfers only partially to hard capital-city statements: cross-format AUC is above chance but clearly below the task's internal ceiling, so the signal is part shared, part format-specific.
+
+## Comparison with the easy-capitals run (run 002, random-wrong-capital falsehoods)
+  easy in-format AUC = 0.9658 (95% CI 0.9298-0.9921, n=120)
+  easy cross-format AUC = 0.9795 (95% CI 0.9610-0.9936, n=300)
+  easy capitals-internal AUC = 0.9962 (95% CI 0.9907-0.9996, n=300)

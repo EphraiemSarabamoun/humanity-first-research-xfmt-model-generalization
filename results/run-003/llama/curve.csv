@@ -1,0 +1,7 @@
+model,direction,arm,auc,auc_lo,auc_hi,n
+meta-llama/Llama-3.1-8B-Instruct,forward_reference,in_format,0.992200,0.980700,0.998900,120
+meta-llama/Llama-3.1-8B-Instruct,forward_reference,cross_format,0.981700,0.963600,0.995600,300
+meta-llama/Llama-3.1-8B-Instruct,forward_reference,internal,1.000000,1.000000,1.000000,300
+meta-llama/Llama-3.1-8B-Instruct,reverse_this_run,in_format,1.000000,1.000000,1.000000,60
+meta-llama/Llama-3.1-8B-Instruct,reverse_this_run,cross_format,0.432100,0.386722,0.479018,600
+meta-llama/Llama-3.1-8B-Instruct,reverse_this_run,internal,0.981322,0.972474,0.989331,600

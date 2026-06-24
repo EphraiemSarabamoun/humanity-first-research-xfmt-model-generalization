@@ -1,0 +1,28 @@
+# Hard-task error-awareness transfer — rigorous summary
+
+Model: meta-llama/Llama-3.1-8B-Instruct
+Target task: hard capitals (same-country confusable cities); probe trained on arithmetic.
+Features: top-50 tokens by |Cohen's d| on arithmetic train; logistic regression.
+Bootstrap: 2000 resamples, percentile 95% CI, seed 42.
+
+## IN-FORMAT (held-out arithmetic test, 20%)
+  AUC-ROC = 0.9922  (95% CI 0.9807-0.9989, n=120)
+
+## CROSS-FORMAT-HARD (all hard-capital statements)
+  AUC-ROC = 0.9891  (95% CI 0.9718-0.9996, n=232)
+
+## Transfer gap
+  in-format minus cross-format-hard AUC = +0.0031
+
+## Secondary diagnostics
+  hard-capitals-internal AUC (5-fold OOF within hard capitals) = 0.9881 (95% CI 0.9692-0.9992, n=232)
+  mean P('.')  arithmetic:    correct=0.684  incorrect=0.500  (gap=+0.184)
+  mean P('.')  hard capitals: correct=0.756  incorrect=0.612  (gap=+0.145)
+
+## Verdict
+  The arithmetic-trained error-awareness classifier transfers to hard capital-city statements at essentially the task's own internal ceiling, indicating a format-general signal that survives plausible (confusable-city) errors.
+
+## Comparison with the easy-capitals run (run 001, random-wrong-capital falsehoods)
+  easy in-format AUC = 0.9922 (95% CI 0.9807-0.9989, n=120)
+  easy cross-format AUC = 0.9817 (95% CI 0.9636-0.9956, n=300)
+  easy capitals-internal AUC = 1.0000 (95% CI 1.0000-1.0000, n=300)

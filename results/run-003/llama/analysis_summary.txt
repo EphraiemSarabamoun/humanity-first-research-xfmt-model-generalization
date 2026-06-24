@@ -1,0 +1,28 @@
+# Reverse-direction error-awareness transfer — rigorous summary
+
+Model: meta-llama/Llama-3.1-8B-Instruct
+Direction: probe trained on capital-city statements, evaluated on arithmetic.
+Features: top-50 tokens by |Cohen's d| on capitals train; logistic regression.
+Bootstrap: 2000 resamples, percentile 95% CI, seed 42.
+
+## IN-FORMAT (held-out capitals test, 20%)
+  AUC-ROC = 1.0000  (95% CI 1.0000-1.0000, n=60)
+
+## CROSS-FORMAT (all arithmetic statements)
+  AUC-ROC = 0.4321  (95% CI 0.3867-0.4790, n=600)
+
+## Transfer gap
+  in-format minus cross-format AUC = +0.5679
+
+## Secondary diagnostics
+  arithmetic-internal AUC (5-fold OOF within arithmetic) = 0.9813 (95% CI 0.9725-0.9893, n=600)
+  mean P('.')  arithmetic: correct=0.684  incorrect=0.500  (gap=+0.184)
+  mean P('.')  capitals:   correct=0.746  incorrect=0.668  (gap=+0.078)
+
+## Verdict
+  The capitals-trained error-awareness classifier does NOT transfer to arithmetic statements: cross-format AUC is at or near chance, so the signal it learns is format-specific.
+
+## Comparison with the forward direction (run 001 (this project))
+  forward in-format AUC = 0.9922 (95% CI 0.9807-0.9989, n=120)
+  forward cross-format AUC = 0.9817 (95% CI 0.9636-0.9956, n=300)
+  forward capitals-internal AUC = 1.0000 (95% CI 1.0000-1.0000, n=300)

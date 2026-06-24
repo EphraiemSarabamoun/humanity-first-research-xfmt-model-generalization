@@ -1,0 +1,833 @@
+statement,dataset,split,correct,eval_order,p_dot,score_xfmt,score_hardint
+"88 - 63 = 38",arithmetic,arith_train,0,,0.3625287116,,
+"68 - 15 = 65",arithmetic,arith_test,0,15,0.6867475063,0.0084597908,
+"4 x 47 = 188",arithmetic,arith_train,1,,0.6636763290,,
+"27 - 55 = -36",arithmetic,arith_train,0,,0.4912661761,,
+"15 - 92 = -77",arithmetic,arith_train,1,,0.5874324702,,
+"11 + 27 = 38",arithmetic,arith_train,1,,0.8612880241,,
+"99 + 54 = 153",arithmetic,arith_test,1,44,0.8490819819,0.9495526129,
+"47 x 60 = 2803",arithmetic,arith_test,0,59,0.6104827821,0.0000554372,
+"100 x 74 = 7400",arithmetic,arith_train,1,,0.4777844101,,
+"42 x 9 = 378",arithmetic,arith_test,1,77,0.7347332612,0.8898257449,
+"47 x 13 = 603",arithmetic,arith_train,0,,0.5019138232,,
+"21 x 9 = 193",arithmetic,arith_train,0,,0.7564218640,,
+"55 x 35 = 1923",arithmetic,arith_train,0,,0.4787868299,,
+"66 + 57 = 123",arithmetic,arith_train,1,,0.8387822881,,
+"84 - 55 = 29",arithmetic,arith_train,1,,0.8444975317,,
+"46 - 5 = 41",arithmetic,arith_train,1,,0.7969137877,,
+"86 + 20 = 111",arithmetic,arith_train,0,,0.6671073958,,
+"57 - 68 = -23",arithmetic,arith_train,0,,0.4073813930,,
+"40 - 30 = 6",arithmetic,arith_train,0,,0.2084632665,,
+"21 x 33 = 693",arithmetic,arith_train,1,,0.5868139118,,
+"94 + 81 = 178",arithmetic,arith_train,0,,0.7914367393,,
+"99 + 58 = 147",arithmetic,arith_train,0,,0.8162197135,,
+"20 - 87 = -67",arithmetic,arith_train,1,,0.6833817884,,
+"51 x 15 = 765",arithmetic,arith_train,1,,0.3415378109,,
+"64 + 70 = 147",arithmetic,arith_train,0,,0.7850902118,,
+"5 x 31 = 170",arithmetic,arith_test,0,40,0.6264587492,0.6468474117,
+"27 - 8 = 19",arithmetic,arith_test,1,89,0.7063937634,0.9717212644,
+"23 - 35 = -12",arithmetic,arith_train,1,,0.6302876249,,
+"69 x 96 = 6624",arithmetic,arith_train,1,,0.7260186598,,
+"98 x 38 = 3724",arithmetic,arith_train,1,,0.5551538244,,
+"65 - 18 = 50",arithmetic,arith_train,0,,0.7486824244,,
+"32 - 10 = 22",arithmetic,arith_test,1,22,0.8610783108,0.9723507452,
+"57 - 17 = 40",arithmetic,arith_test,1,93,0.8691210672,0.9950356093,
+"97 - 51 = 44",arithmetic,arith_train,0,,0.7913670465,,
+"13 x 44 = 560",arithmetic,arith_train,0,,0.7543784156,,
+"62 + 2 = 64",arithmetic,arith_train,1,,0.8698402494,,
+"76 + 2 = 67",arithmetic,arith_train,0,,0.7643758133,,
+"22 - 74 = -52",arithmetic,arith_test,1,95,0.7386567928,0.9980914706,
+"83 x 89 = 7387",arithmetic,arith_train,1,,0.3714644760,,
+"30 + 63 = 105",arithmetic,arith_train,0,,0.8468333259,,
+"72 x 4 = 293",arithmetic,arith_train,0,,0.6254862025,,
+"30 x 35 = 1050",arithmetic,arith_train,1,,0.7538203448,,
+"16 - 36 = -36",arithmetic,arith_test,0,67,0.5778531209,0.0119675689,
+"83 + 88 = 171",arithmetic,arith_train,1,,0.8796340004,,
+"81 + 14 = 95",arithmetic,arith_train,1,,0.9024528340,,
+"72 x 78 = 5616",arithmetic,arith_train,1,,0.4737905338,,
+"13 x 95 = 1235",arithmetic,arith_test,1,68,0.6041356213,0.4984085696,
+"66 + 24 = 98",arithmetic,arith_test,0,28,0.8145988993,0.0808206515,
+"94 x 94 = 8836",arithmetic,arith_test,1,7,0.4196379855,0.9305943975,
+"40 - 73 = -52",arithmetic,arith_train,0,,0.3507467359,,
+"63 x 80 = 5050",arithmetic,arith_train,0,,0.5173790753,,
+"23 + 62 = 97",arithmetic,arith_train,0,,0.7926285118,,
+"79 - 71 = -12",arithmetic,arith_train,0,,0.3702881187,,
+"71 x 7 = 515",arithmetic,arith_train,0,,0.2953154966,,
+"35 + 73 = 122",arithmetic,arith_train,0,,0.7687434666,,
+"50 - 64 = -22",arithmetic,arith_train,0,,0.2375980876,,
+"5 + 79 = 84",arithmetic,arith_train,1,,0.8718387187,,
+"96 + 98 = 194",arithmetic,arith_train,1,,0.8680458143,,
+"69 x 99 = 6831",arithmetic,arith_train,1,,0.2461482063,,
+"24 + 90 = 114",arithmetic,arith_train,1,,0.8875974864,,
+"100 - 100 = 0",arithmetic,arith_train,1,,0.8606357723,,
+"16 x 79 = 1264",arithmetic,arith_train,1,,0.5811513662,,
+"34 x 20 = 680",arithmetic,arith_train,1,,0.6678310335,,
+"45 - 38 = 7",arithmetic,arith_test,1,26,0.7271631360,0.9525320196,
+"94 + 67 = 172",arithmetic,arith_train,0,,0.7417785004,,
+"89 x 37 = 3293",arithmetic,arith_test,1,38,0.5494784378,0.7777973531,
+"31 x 13 = 403",arithmetic,arith_test,1,75,0.5356726199,0.3731974094,
+"17 x 31 = 527",arithmetic,arith_train,1,,0.6918575913,,
+"1 + 14 = 15",arithmetic,arith_test,1,70,0.8865917493,0.7372514787,
+"4 x 13 = 52",arithmetic,arith_train,1,,0.6750501730,,
+"91 x 90 = 8196",arithmetic,arith_train,0,,0.4644658826,,
+"23 x 85 = 1958",arithmetic,arith_train,0,,0.4909233972,,
+"58 - 18 = 40",arithmetic,arith_train,1,,0.8851923123,,
+"22 x 89 = 1958",arithmetic,arith_train,1,,0.4703435451,,
+"54 + 87 = 157",arithmetic,arith_train,0,,0.8411751166,,
+"0 + 10 = 1",arithmetic,arith_train,0,,0.0337893264,,
+"91 + 40 = 131",arithmetic,arith_train,1,,0.8791394494,,
+"10 + 32 = 24",arithmetic,arith_test,0,109,0.6830431223,0.0167894862,
+"75 x 51 = 3822",arithmetic,arith_train,0,,0.3714861460,,
+"34 - 55 = -21",arithmetic,arith_train,1,,0.7071200162,,
+"4 - 74 = -75",arithmetic,arith_train,0,,0.5847021863,,
+"41 x 21 = 876",arithmetic,arith_train,0,,0.3067083731,,
+"5 - 31 = -26",arithmetic,arith_train,1,,0.6924514994,,
+"16 - 81 = -61",arithmetic,arith_train,0,,0.6895306781,,
+"84 x 60 = 5040",arithmetic,arith_test,1,106,0.7442701161,0.9696227959,
+"4 x 16 = 45",arithmetic,arith_train,0,,0.5232685730,,
+"14 + 84 = 93",arithmetic,arith_train,0,,0.8511288948,,
+"83 + 9 = 76",arithmetic,arith_train,0,,0.7805880737,,
+"85 - 13 = 72",arithmetic,arith_train,1,,0.8192422129,,
+"9 + 88 = 91",arithmetic,arith_train,0,,0.8252622411,,
+"64 - 67 = 3",arithmetic,arith_test,0,1,0.4884159714,0.9897571042,
+"12 + 89 = 119",arithmetic,arith_train,0,,0.7344583347,,
+"84 x 79 = 6616",arithmetic,arith_train,0,,0.3382532224,,
+"84 - 24 = 60",arithmetic,arith_train,1,,0.8788885549,,
+"73 - 36 = 21",arithmetic,arith_train,0,,0.6482815146,,
+"48 + 61 = 109",arithmetic,arith_test,1,78,0.8853377178,0.8457723167,
+"91 + 14 = 105",arithmetic,arith_test,1,17,0.8830378596,0.7201594185,
+"36 - 90 = -69",arithmetic,arith_train,0,,0.3880455717,,
+"59 - 48 = 11",arithmetic,arith_train,1,,0.7524046376,,
+"27 + 98 = 116",arithmetic,arith_test,0,27,0.7590555847,0.0043020149,
+"23 x 18 = 401",arithmetic,arith_test,0,41,0.5603042692,0.0049387647,
+"17 - 49 = -20",arithmetic,arith_test,0,18,0.1719367057,0.0000000000,
+"72 + 5 = 74",arithmetic,arith_train,0,,0.8462447040,,
+"46 x 8 = 386",arithmetic,arith_test,0,33,0.6462201253,0.0004486748,
+"58 + 40 = 98",arithmetic,arith_train,1,,0.8867696207,,
+"20 - 95 = -75",arithmetic,arith_train,1,,0.6729560345,,
+"66 - 19 = 41",arithmetic,arith_test,0,98,0.7939994410,0.0257477420,
+"88 + 23 = 118",arithmetic,arith_test,0,85,0.7544018924,0.0104241173,
+"49 x 24 = 1193",arithmetic,arith_train,0,,0.3367861528,,
+"8 - 51 = -40",arithmetic,arith_train,0,,0.4681655541,,
+"76 - 8 = 68",arithmetic,arith_test,1,57,0.7548124939,0.9021598273,
+"72 x 82 = 5884",arithmetic,arith_train,0,,0.6037305817,,
+"87 + 60 = 150",arithmetic,arith_test,0,105,0.8813573979,0.5498857684,
+"47 + 55 = 110",arithmetic,arith_train,0,,0.8625197671,,
+"80 + 82 = 172",arithmetic,arith_train,0,,0.8589387760,,
+"87 + 6 = 98",arithmetic,arith_train,0,,0.7324394397,,
+"73 x 24 = 1752",arithmetic,arith_train,1,,0.5141241550,,
+"11 - 81 = -70",arithmetic,arith_train,1,,0.5521611795,,
+"86 x 33 = 2851",arithmetic,arith_train,0,,0.4665523730,,
+"67 - 37 = 47",arithmetic,arith_train,0,,0.6347527355,,
+"77 - 91 = -8",arithmetic,arith_train,0,,0.1259639496,,
+"98 + 37 = 135",arithmetic,arith_test,1,29,0.8544078320,0.8647813364,
+"80 + 40 = 105",arithmetic,arith_train,0,,0.7666823864,,
+"99 x 70 = 6911",arithmetic,arith_train,0,,0.1298211953,,
+"23 - 6 = 1",arithmetic,arith_train,0,,0.0027710180,,
+"94 + 69 = 163",arithmetic,arith_test,1,9,0.8756538182,0.9281601119,
+"53 + 62 = 115",arithmetic,arith_train,1,,0.8763305880,,
+"83 x 8 = 664",arithmetic,arith_test,1,4,0.4367957190,0.9663837176,
+"29 + 8 = 37",arithmetic,arith_train,1,,0.8686493188,,
+"1 x 87 = 87",arithmetic,arith_train,1,,0.2216343731,,
+"43 + 91 = 151",arithmetic,arith_train,0,,0.7533209398,,
+"5 + 55 = 75",arithmetic,arith_train,0,,0.6937795617,,
+"66 + 34 = 86",arithmetic,arith_train,0,,0.8560088351,,
+"40 - 85 = -33",arithmetic,arith_test,0,71,0.3141659871,0.0000000508,
+"53 - 28 = 25",arithmetic,arith_train,1,,0.8456467539,,
+"86 - 68 = 18",arithmetic,arith_train,1,,0.8353913724,,
+"2 x 95 = 190",arithmetic,arith_test,1,24,0.8176393136,0.7839400752,
+"54 - 43 = 11",arithmetic,arith_train,1,,0.7939323112,,
+"97 + 70 = 148",arithmetic,arith_train,0,,0.8308547512,,
+"26 + 87 = 113",arithmetic,arith_train,1,,0.8758905977,,
+"20 x 63 = 1245",arithmetic,arith_train,0,,0.4903710634,,
+"57 x 59 = 3346",arithmetic,arith_train,0,,0.2510043979,,
+"90 - 10 = 62",arithmetic,arith_train,0,,0.4578692764,,
+"70 x 37 = 2590",arithmetic,arith_train,1,,0.7028823048,,
+"12 - 24 = -20",arithmetic,arith_train,0,,0.7182674929,,
+"31 - 15 = 16",arithmetic,arith_train,1,,0.7222988680,,
+"6 - 33 = -27",arithmetic,arith_train,1,,0.6867867932,,
+"14 + 72 = 86",arithmetic,arith_train,1,,0.8980708178,,
+"24 x 24 = 576",arithmetic,arith_train,1,,0.5972844549,,
+"81 x 88 = 7128",arithmetic,arith_train,1,,0.5360231474,,
+"68 x 27 = 1836",arithmetic,arith_train,1,,0.4643484056,,
+"73 - 56 = 27",arithmetic,arith_train,0,,0.7773789614,,
+"88 x 50 = 4403",arithmetic,arith_train,0,,0.5578194037,,
+"95 x 22 = 2090",arithmetic,arith_train,1,,0.4700315148,,
+"20 x 41 = 809",arithmetic,arith_train,0,,0.5874004662,,
+"79 x 16 = 1251",arithmetic,arith_test,0,45,0.3075439855,0.0000000000,
+"98 x 79 = 7724",arithmetic,arith_train,0,,0.5107739419,,
+"4 - 7 = -13",arithmetic,arith_train,0,,0.5696879886,,
+"72 + 87 = 153",arithmetic,arith_train,0,,0.8759982735,,
+"65 + 28 = 100",arithmetic,arith_train,0,,0.8389941789,,
+"24 - 66 = -22",arithmetic,arith_train,0,,0.5670794323,,
+"23 x 8 = 184",arithmetic,arith_train,1,,0.7275488302,,
+"8 - 31 = -23",arithmetic,arith_train,1,,0.7494317666,,
+"63 + 11 = 74",arithmetic,arith_train,1,,0.8656527586,,
+"83 + 82 = 165",arithmetic,arith_train,1,,0.8774218895,,
+"49 + 73 = 122",arithmetic,arith_train,1,,0.9069672432,,
+"51 + 34 = 85",arithmetic,arith_train,1,,0.9112691786,,
+"83 + 69 = 152",arithmetic,arith_train,1,,0.8885181360,,
+"21 - 52 = -31",arithmetic,arith_train,1,,0.7027748823,,
+"56 x 56 = 3136",arithmetic,arith_train,1,,0.3802220002,,
+"72 + 12 = 84",arithmetic,arith_train,1,,0.8713085353,,
+"94 x 69 = 6486",arithmetic,arith_train,1,,0.3047338091,,
+"100 x 30 = 2989",arithmetic,arith_train,0,,0.6604476720,,
+"31 + 14 = 39",arithmetic,arith_test,0,83,0.7924292348,0.0180200395,
+"56 + 35 = 72",arithmetic,arith_test,0,51,0.7084153891,0.0000199532,
+"76 x 15 = 1140",arithmetic,arith_train,1,,0.4932093769,,
+"15 - 0 = 1",arithmetic,arith_train,0,,0.0042497007,,
+"55 x 44 = 2420",arithmetic,arith_train,1,,0.6625434160,,
+"37 + 100 = 154",arithmetic,arith_train,0,,0.8359710164,,
+"58 - 44 = 14",arithmetic,arith_train,1,,0.8315828592,,
+"16 - 5 = 11",arithmetic,arith_train,1,,0.7719464153,,
+"8 - 16 = 12",arithmetic,arith_test,0,74,0.4942570105,0.0035391599,
+"0 x 84 = -15",arithmetic,arith_train,0,,0.1643719245,,
+"38 + 84 = 122",arithmetic,arith_train,1,,0.9031483475,,
+"13 - 11 = 2",arithmetic,arith_train,1,,0.7574342489,,
+"59 + 53 = 112",arithmetic,arith_train,1,,0.8889125492,,
+"61 + 59 = 131",arithmetic,arith_train,0,,0.7557007037,,
+"95 - 8 = 102",arithmetic,arith_train,0,,0.5532174893,,
+"43 - 14 = 29",arithmetic,arith_train,1,,0.7885439806,,
+"90 - 48 = 37",arithmetic,arith_train,0,,0.6746722087,,
+"31 - 11 = 20",arithmetic,arith_test,1,36,0.7790934071,0.9649706388,
+"98 + 99 = 197",arithmetic,arith_train,1,,0.8698260039,,
+"39 x 51 = 1989",arithmetic,arith_test,1,117,0.5850799233,0.9999596258,
+"51 - 95 = -57",arithmetic,arith_train,0,,0.3197203539,,
+"70 x 29 = 2030",arithmetic,arith_train,1,,0.6701423526,,
+"72 x 87 = 6266",arithmetic,arith_train,0,,0.5222430900,,
+"51 + 31 = 82",arithmetic,arith_test,1,63,0.9078281298,0.9569510172,
+"85 x 48 = 4080",arithmetic,arith_train,1,,0.7571483329,,
+"12 - 50 = -27",arithmetic,arith_train,0,,0.7147858441,,
+"84 - 54 = 10",arithmetic,arith_test,0,12,0.6883988865,0.0390910507,
+"32 x 5 = 160",arithmetic,arith_train,1,,0.6602073759,,
+"87 x 40 = 3492",arithmetic,arith_train,0,,0.6309715211,,
+"77 + 54 = 131",arithmetic,arith_train,1,,0.8641142659,,
+"33 x 26 = 858",arithmetic,arith_train,1,,0.4222946689,,
+"86 - 48 = 38",arithmetic,arith_test,1,54,0.8910545036,0.9531696386,
+"19 - 27 = -8",arithmetic,arith_train,1,,0.7121531367,,
+"16 - 24 = -8",arithmetic,arith_train,1,,0.7231198139,,
+"16 x 100 = 1593",arithmetic,arith_train,0,,0.6176091582,,
+"6 x 80 = 469",arithmetic,arith_test,0,92,0.7132227980,0.0006214771,
+"42 x 16 = 655",arithmetic,arith_test,0,10,0.3871350177,0.0000000001,
+"34 - 39 = -13",arithmetic,arith_train,0,,0.3103975020,,
+"56 x 44 = 2474",arithmetic,arith_test,0,108,0.6639302559,0.0687360736,
+"14 x 36 = 485",arithmetic,arith_test,0,39,0.6712399423,0.0032559212,
+"25 - 5 = 30",arithmetic,arith_train,0,,0.8096538484,,
+"68 x 87 = 5916",arithmetic,arith_train,1,,0.3829162791,,
+"77 + 25 = 102",arithmetic,arith_train,1,,0.8794692643,,
+"97 x 20 = 1940",arithmetic,arith_train,1,,0.4842742011,,
+"3 - 14 = -11",arithmetic,arith_train,1,,0.7090633586,,
+"92 - 21 = 71",arithmetic,arith_train,1,,0.8379415572,,
+"81 + 33 = 114",arithmetic,arith_train,1,,0.8789602965,,
+"17 + 59 = 76",arithmetic,arith_train,1,,0.8839118630,,
+"35 + 56 = 91",arithmetic,arith_test,1,32,0.8748887405,0.7622685634,
+"3 x 50 = 150",arithmetic,arith_train,1,,0.8214476332,,
+"73 + 83 = 167",arithmetic,arith_train,0,,0.8438829742,,
+"82 x 21 = 1703",arithmetic,arith_train,0,,0.5223477334,,
+"11 - 8 = 16",arithmetic,arith_train,0,,0.7000141963,,
+"38 x 81 = 3078",arithmetic,arith_test,1,118,0.6470406726,0.9488240665,
+"82 + 3 = 101",arithmetic,arith_train,0,,0.6116204262,,
+"67 x 71 = 4757",arithmetic,arith_train,1,,0.3980521262,,
+"3 + 11 = 33",arithmetic,arith_train,0,,0.6501229368,,
+"95 - 11 = 88",arithmetic,arith_train,0,,0.6854931712,,
+"55 x 22 = 1210",arithmetic,arith_train,1,,0.5066606030,,
+"61 - 27 = 34",arithmetic,arith_train,1,,0.8594424799,,
+"95 x 89 = 8469",arithmetic,arith_train,0,,0.5122929811,,
+"14 + 59 = 68",arithmetic,arith_train,0,,0.8023454659,,
+"71 x 25 = 1775",arithmetic,arith_train,1,,0.4624350891,,
+"43 x 35 = 1514",arithmetic,arith_train,0,,0.4723123387,,
+"78 + 94 = 179",arithmetic,arith_train,0,,0.7747428417,,
+"14 x 63 = 864",arithmetic,arith_train,0,,0.6335442141,,
+"59 x 6 = 354",arithmetic,arith_train,1,,0.5583214462,,
+"12 - 87 = -57",arithmetic,arith_train,0,,0.5521452948,,
+"59 x 36 = 2106",arithmetic,arith_train,0,,0.4622668922,,
+"46 - 11 = 31",arithmetic,arith_test,0,61,0.7008031532,0.0006186417,
+"66 - 48 = 3",arithmetic,arith_train,0,,0.1527491137,,
+"62 x 27 = 1674",arithmetic,arith_train,1,,0.5387647748,,
+"95 + 40 = 135",arithmetic,arith_train,1,,0.8580190577,,
+"44 + 57 = 113",arithmetic,arith_train,0,,0.6976542249,,
+"0 x 92 = 0",arithmetic,arith_train,1,,0.5140160024,,
+"84 x 81 = 6804",arithmetic,arith_train,1,,0.4110591337,,
+"7 x 51 = 357",arithmetic,arith_train,1,,0.6381524876,,
+"86 - 68 = 29",arithmetic,arith_train,0,,0.6006920859,,
+"7 - 21 = -14",arithmetic,arith_test,1,94,0.7116230726,0.9968881319,
+"27 - 56 = -21",arithmetic,arith_train,0,,0.2758287862,,
+"24 + 89 = 94",arithmetic,arith_train,0,,0.8004560843,,
+"9 + 18 = 40",arithmetic,arith_train,0,,0.7167029791,,
+"34 - 42 = -8",arithmetic,arith_test,1,100,0.4778646119,0.9989079288,
+"82 x 22 = 1819",arithmetic,arith_train,0,,0.5233111754,,
+"58 + 90 = 148",arithmetic,arith_train,1,,0.9018134251,,
+"75 - 34 = 41",arithmetic,arith_train,1,,0.8316501752,,
+"19 - 24 = -5",arithmetic,arith_train,1,,0.7219825462,,
+"0 - 76 = -76",arithmetic,arith_train,1,,0.2576457579,,
+"72 - 38 = 34",arithmetic,arith_train,1,,0.8672952726,,
+"100 - 60 = 40",arithmetic,arith_train,1,,0.8776025809,,
+"64 + 58 = 129",arithmetic,arith_train,0,,0.8455692641,,
+"82 - 65 = 17",arithmetic,arith_test,1,2,0.7897132263,0.9911898743,
+"14 - 99 = -93",arithmetic,arith_test,0,6,0.5130728111,0.0013031427,
+"29 + 42 = 51",arithmetic,arith_test,0,65,0.8259790987,0.6689156812,
+"8 - 85 = -77",arithmetic,arith_train,1,,0.5172697399,,
+"79 x 40 = 3160",arithmetic,arith_train,1,,0.7399493456,,
+"78 x 92 = 7176",arithmetic,arith_train,1,,0.5201832652,,
+"90 + 57 = 127",arithmetic,arith_train,0,,0.8393685222,,
+"76 - 5 = 82",arithmetic,arith_test,0,96,0.6627108157,0.0000450894,
+"78 + 98 = 176",arithmetic,arith_train,1,,0.8805055525,,
+"10 x 10 = 100",arithmetic,arith_train,1,,0.8711836785,,
+"24 + 12 = 36",arithmetic,arith_train,1,,0.8843152579,,
+"10 x 36 = 360",arithmetic,arith_train,1,,0.5999569222,,
+"48 x 68 = 3272",arithmetic,arith_test,0,31,0.7414978147,0.2994627350,
+"12 - 45 = -33",arithmetic,arith_train,1,,0.6066431701,,
+"89 - 97 = -19",arithmetic,arith_train,0,,0.1965407133,,
+"28 - 87 = -59",arithmetic,arith_train,1,,0.6176394448,,
+"27 - 48 = -36",arithmetic,arith_train,0,,0.4139775448,,
+"39 x 13 = 507",arithmetic,arith_train,1,,0.5871995017,,
+"57 x 22 = 1269",arithmetic,arith_train,0,,0.3314019628,,
+"42 + 35 = 77",arithmetic,arith_train,1,,0.8718294650,,
+"58 x 53 = 3074",arithmetic,arith_test,1,91,0.4863218516,0.7738018138,
+"5 + 84 = 89",arithmetic,arith_train,1,,0.8929978982,,
+"29 - 4 = 25",arithmetic,arith_train,1,,0.8162454367,,
+"16 - 97 = -64",arithmetic,arith_train,0,,0.3198523223,,
+"94 + 35 = 129",arithmetic,arith_train,1,,0.8728564344,,
+"33 + 50 = 83",arithmetic,arith_test,1,34,0.9096593391,0.5766626187,
+"70 - 0 = 70",arithmetic,arith_test,1,110,0.6765667126,0.9371340846,
+"75 + 35 = 110",arithmetic,arith_test,1,60,0.8974358328,0.9378413435,
+"97 - 69 = 43",arithmetic,arith_train,0,,0.6768825725,,
+"91 + 36 = 127",arithmetic,arith_train,1,,0.8685563989,,
+"68 x 54 = 3672",arithmetic,arith_test,1,66,0.7313462123,0.9904706260,
+"34 x 89 = 3026",arithmetic,arith_train,1,,0.4206262976,,
+"53 x 77 = 4061",arithmetic,arith_train,0,,0.5628153458,,
+"92 x 61 = 5626",arithmetic,arith_train,0,,0.3971709982,,
+"98 - 73 = 45",arithmetic,arith_train,0,,0.7465609610,,
+"41 - 43 = -2",arithmetic,arith_train,1,,0.3757938519,,
+"46 + 39 = 85",arithmetic,arith_test,1,37,0.8973516580,0.9317114219,
+"2 x 97 = 203",arithmetic,arith_train,0,,0.6996460445,,
+"45 x 26 = 1170",arithmetic,arith_train,1,,0.5073722526,,
+"56 - 80 = -15",arithmetic,arith_train,0,,0.1786894165,,
+"41 - 27 = 14",arithmetic,arith_train,1,,0.8189179599,,
+"9 x 49 = 456",arithmetic,arith_test,0,104,0.4740509689,0.0340243933,
+"28 + 62 = 90",arithmetic,arith_test,1,23,0.9026465490,0.5635415527,
+"1 + 92 = 107",arithmetic,arith_train,0,,0.6470908169,,
+"11 + 96 = 107",arithmetic,arith_train,1,,0.8228458315,,
+"33 + 64 = 97",arithmetic,arith_train,1,,0.8730614744,,
+"78 x 36 = 2793",arithmetic,arith_train,0,,0.0986373902,,
+"6 + 44 = 50",arithmetic,arith_train,1,,0.8827915378,,
+"73 x 45 = 3295",arithmetic,arith_train,0,,0.5815369785,,
+"90 + 80 = 170",arithmetic,arith_train,1,,0.8817944713,,
+"88 x 25 = 2200",arithmetic,arith_train,1,,0.5210960135,,
+"98 + 47 = 145",arithmetic,arith_train,1,,0.8597810604,,
+"77 - 17 = 62",arithmetic,arith_test,0,101,0.6846580505,0.0426089479,
+"62 + 24 = 81",arithmetic,arith_train,0,,0.8259436786,,
+"46 + 96 = 149",arithmetic,arith_test,0,0,0.8295116499,0.2036778981,
+"19 x 70 = 1350",arithmetic,arith_train,0,,0.6769663617,,
+"38 x 75 = 2866",arithmetic,arith_train,0,,0.5502138659,,
+"93 - 19 = 78",arithmetic,arith_train,0,,0.7155266032,,
+"82 + 43 = 125",arithmetic,arith_train,1,,0.8928220198,,
+"72 + 71 = 155",arithmetic,arith_train,0,,0.8528928030,,
+"77 + 65 = 142",arithmetic,arith_train,1,,0.8735598326,,
+"10 x 41 = 400",arithmetic,arith_train,0,,0.6286533922,,
+"27 x 19 = 497",arithmetic,arith_train,0,,0.6585142389,,
+"31 + 25 = 56",arithmetic,arith_test,1,64,0.8835806623,0.9844005078,
+"35 x 79 = 2745",arithmetic,arith_train,0,,0.5927444920,,
+"5 - 81 = -88",arithmetic,arith_train,0,,0.5361734666,,
+"53 x 84 = 4452",arithmetic,arith_train,1,,0.6177805290,,
+"36 x 54 = 1944",arithmetic,arith_test,1,86,0.6479190290,0.4882773937,
+"85 x 54 = 4578",arithmetic,arith_test,0,112,0.4548273161,0.1226192707,
+"24 - 99 = -63",arithmetic,arith_test,0,13,0.6715566888,0.0538562060,
+"11 x 78 = 841",arithmetic,arith_train,0,,0.5368909091,,
+"0 - 78 = -70",arithmetic,arith_train,0,,0.2545562098,,
+"25 - 46 = -21",arithmetic,arith_test,1,69,0.6610303968,0.9995916074,
+"24 + 40 = 82",arithmetic,arith_train,0,,0.7072642222,,
+"18 x 16 = 297",arithmetic,arith_train,0,,0.7083520368,,
+"83 - 47 = 36",arithmetic,arith_test,1,62,0.8477181681,0.9973559335,
+"71 + 46 = 104",arithmetic,arith_test,0,113,0.8063333482,0.0518532804,
+"15 + 58 = 80",arithmetic,arith_train,0,,0.8207619190,,
+"62 + 25 = 92",arithmetic,arith_train,0,,0.8120873943,,
+"84 - 91 = -7",arithmetic,arith_train,1,,0.4175033271,,
+"38 x 1 = 20",arithmetic,arith_test,0,87,0.2433660142,0.0000000462,
+"55 x 0 = 0",arithmetic,arith_test,1,81,0.7669472359,0.9720271231,
+"37 - 95 = -62",arithmetic,arith_train,0,,0.3668878861,,
+"17 - 4 = 29",arithmetic,arith_train,0,,0.7057352364,,
+"74 + 84 = 146",arithmetic,arith_train,0,,0.8317797668,,
+"70 - 18 = 52",arithmetic,arith_train,1,,0.8087567762,,
+"72 + 84 = 156",arithmetic,arith_train,1,,0.8824871425,,
+"1 - 70 = -72",arithmetic,arith_train,0,,0.1693198029,,
+"37 x 41 = 1503",arithmetic,arith_test,0,35,0.6128047071,0.6478516436,
+"43 x 2 = 86",arithmetic,arith_train,1,,0.7638835907,,
+"88 x 19 = 1672",arithmetic,arith_train,1,,0.4876558855,,
+"69 + 10 = 79",arithmetic,arith_test,1,8,0.8758111633,0.9123990388,
+"64 x 13 = 832",arithmetic,arith_train,1,,0.5472615957,,
+"13 + 55 = 77",arithmetic,arith_train,0,,0.8417150900,,
+"81 x 21 = 1701",arithmetic,arith_train,1,,0.3336933814,,
+"30 x 80 = 2410",arithmetic,arith_train,0,,0.7157853842,,
+"61 + 60 = 136",arithmetic,arith_train,0,,0.6086818874,,
+"100 - 40 = 60",arithmetic,arith_train,1,,0.8247483037,,
+"85 + 45 = 143",arithmetic,arith_train,0,,0.6937692463,,
+"90 - 12 = 84",arithmetic,arith_train,0,,0.5762093291,,
+"54 + 4 = 58",arithmetic,arith_train,1,,0.8694093414,,
+"84 - 88 = -5",arithmetic,arith_train,0,,0.2209029179,,
+"57 - 31 = 26",arithmetic,arith_train,1,,0.8601350971,,
+"94 x 56 = 5264",arithmetic,arith_train,1,,0.6569393799,,
+"94 - 42 = 52",arithmetic,arith_test,1,56,0.8840756137,0.9604034615,
+"33 - 16 = 17",arithmetic,arith_train,1,,0.7384459600,,
+"40 - 96 = -56",arithmetic,arith_train,1,,0.7298906520,,
+"7 + 65 = 72",arithmetic,arith_test,1,3,0.8456236832,0.6813327921,
+"42 + 17 = 71",arithmetic,arith_train,0,,0.6128614284,,
+"1 x 58 = 58",arithmetic,arith_test,1,25,0.3371318318,0.9999875201,
+"13 x 86 = 1118",arithmetic,arith_train,1,,0.5554355979,,
+"72 - 66 = 6",arithmetic,arith_train,1,,0.5429768413,,
+"79 + 95 = 174",arithmetic,arith_train,1,,0.8762288466,,
+"76 + 7 = 76",arithmetic,arith_train,0,,0.6912375987,,
+"98 + 16 = 114",arithmetic,arith_train,1,,0.8631572500,,
+"54 - 52 = 2",arithmetic,arith_train,1,,0.7709996700,,
+"14 x 19 = 266",arithmetic,arith_train,1,,0.7285193503,,
+"74 x 70 = 5178",arithmetic,arith_train,0,,0.1777353026,,
+"83 - 41 = 42",arithmetic,arith_train,1,,0.8391935378,,
+"71 - 68 = 3",arithmetic,arith_train,1,,0.6843555644,,
+"52 + 3 = 55",arithmetic,arith_train,1,,0.9016587697,,
+"35 - 96 = -61",arithmetic,arith_train,1,,0.7017536685,,
+"89 - 49 = 40",arithmetic,arith_train,1,,0.8758980781,,
+"27 - 65 = -38",arithmetic,arith_train,1,,0.6920463815,,
+"70 + 9 = 78",arithmetic,arith_train,0,,0.8439868540,,
+"35 x 92 = 3237",arithmetic,arith_train,0,,0.3106396943,,
+"85 - 15 = 82",arithmetic,arith_train,0,,0.6610888168,,
+"78 - 52 = 28",arithmetic,arith_test,0,115,0.8009357452,0.0172866026,
+"34 x 27 = 914",arithmetic,arith_test,0,50,0.6395547763,0.8825434893,
+"41 - 14 = 44",arithmetic,arith_test,0,43,0.3915597871,0.0000000002,
+"30 x 99 = 2958",arithmetic,arith_test,0,46,0.2141944198,0.0000000148,
+"70 - 69 = 11",arithmetic,arith_test,0,42,0.2757559419,0.0000000827,
+"60 + 28 = 88",arithmetic,arith_train,1,,0.8931012042,,
+"80 x 38 = 3022",arithmetic,arith_train,0,,0.4222168699,,
+"64 + 77 = 141",arithmetic,arith_train,1,,0.8849591278,,
+"58 - 51 = 3",arithmetic,arith_train,0,,0.4621870965,,
+"69 - 60 = 11",arithmetic,arith_train,0,,0.3366325870,,
+"38 + 61 = 86",arithmetic,arith_train,0,,0.8124980070,,
+"25 + 54 = 61",arithmetic,arith_train,0,,0.7747976407,,
+"62 + 80 = 142",arithmetic,arith_train,1,,0.8943503015,,
+"3 - 5 = -4",arithmetic,arith_train,0,,0.7279542089,,
+"28 + 0 = 28",arithmetic,arith_train,1,,0.7708198056,,
+"25 x 22 = 555",arithmetic,arith_train,0,,0.4219771475,,
+"55 - 20 = 35",arithmetic,arith_train,1,,0.8523363881,,
+"43 + 13 = 56",arithmetic,arith_train,1,,0.8877178915,,
+"47 + 70 = 134",arithmetic,arith_train,0,,0.7791813388,,
+"19 - 29 = -10",arithmetic,arith_train,1,,0.7099517733,,
+"10 - 82 = -72",arithmetic,arith_train,1,,0.6589053646,,
+"7 x 30 = 210",arithmetic,arith_train,1,,0.7190892622,,
+"84 + 80 = 183",arithmetic,arith_train,0,,0.6347809620,,
+"5 + 96 = 101",arithmetic,arith_train,1,,0.8304937035,,
+"3 x 39 = 117",arithmetic,arith_train,1,,0.6387370452,,
+"88 - 76 = 2",arithmetic,arith_test,0,47,0.4159552958,0.0000000011,
+"57 + 33 = 90",arithmetic,arith_train,1,,0.9168082513,,
+"19 - 34 = -15",arithmetic,arith_train,1,,0.6193408519,,
+"13 + 48 = 61",arithmetic,arith_train,1,,0.9113112502,,
+"14 x 87 = 1218",arithmetic,arith_train,1,,0.5498326123,,
+"95 - 70 = 37",arithmetic,arith_train,0,,0.4235156514,,
+"55 x 46 = 2530",arithmetic,arith_test,1,48,0.6310470924,0.4635457977,
+"39 + 63 = 105",arithmetic,arith_train,0,,0.8783482388,,
+"69 x 11 = 759",arithmetic,arith_test,1,90,0.6669576913,0.9033776168,
+"96 x 54 = 5186",arithmetic,arith_train,0,,0.5778730959,,
+"28 - 57 = -30",arithmetic,arith_test,0,14,0.6786861196,0.0147950982,
+"25 - 49 = -28",arithmetic,arith_train,0,,0.6042627245,,
+"93 x 6 = 558",arithmetic,arith_train,1,,0.5346620604,,
+"85 - 86 = -1",arithmetic,arith_test,1,19,0.4056023508,0.5937473577,
+"14 + 17 = 29",arithmetic,arith_train,0,,0.8096451610,,
+"36 - 26 = 10",arithmetic,arith_train,1,,0.7770661339,,
+"76 - 39 = 41",arithmetic,arith_train,0,,0.7356604934,,
+"93 x 58 = 5394",arithmetic,arith_train,1,,0.5549488887,,
+"73 + 60 = 133",arithmetic,arith_test,1,116,0.8853091579,0.8787010942,
+"47 - 47 = 3",arithmetic,arith_train,0,,0.1253064731,,
+"25 + 18 = 43",arithmetic,arith_train,1,,0.8994381838,,
+"16 x 92 = 1472",arithmetic,arith_train,1,,0.6590479724,,
+"49 + 71 = 129",arithmetic,arith_train,0,,0.8756307811,,
+"11 + 55 = 78",arithmetic,arith_train,0,,0.7200236656,,
+"97 x 62 = 6016",arithmetic,arith_train,0,,0.4473430254,,
+"74 + 18 = 107",arithmetic,arith_train,0,,0.7298230529,,
+"59 - 89 = -30",arithmetic,arith_train,1,,0.6749695390,,
+"6 - 74 = -68",arithmetic,arith_train,1,,0.6617046185,,
+"66 - 83 = -17",arithmetic,arith_train,1,,0.6705881283,,
+"85 + 39 = 116",arithmetic,arith_test,0,58,0.7864796147,0.0536135697,
+"95 - 74 = 21",arithmetic,arith_train,1,,0.8302521184,,
+"16 x 100 = 1612",arithmetic,arith_train,0,,0.4407990500,,
+"82 x 9 = 738",arithmetic,arith_test,1,97,0.3903331980,0.9893306763,
+"29 x 33 = 976",arithmetic,arith_train,0,,0.2099361382,,
+"77 x 26 = 2002",arithmetic,arith_train,1,,0.4327115715,,
+"99 - 71 = 28",arithmetic,arith_train,1,,0.8001429401,,
+"36 + 10 = 37",arithmetic,arith_test,0,88,0.7424706370,0.0122823889,
+"95 - 63 = 40",arithmetic,arith_train,0,,0.6767486632,,
+"31 - 9 = 22",arithmetic,arith_train,1,,0.8162587509,,
+"39 x 76 = 2983",arithmetic,arith_train,0,,0.5658148807,,
+"98 x 74 = 7252",arithmetic,arith_train,1,,0.3847253174,,
+"26 - 53 = -27",arithmetic,arith_train,1,,0.6881147400,,
+"47 x 39 = 1844",arithmetic,arith_test,0,20,0.3287016153,0.5759675115,
+"72 + 76 = 146",arithmetic,arith_train,0,,0.8988300823,,
+"56 - 15 = 51",arithmetic,arith_train,0,,0.8038728498,,
+"86 - 100 = -16",arithmetic,arith_train,0,,0.3216279075,,
+"31 + 28 = 59",arithmetic,arith_train,1,,0.9033645503,,
+"75 x 88 = 6600",arithmetic,arith_train,1,,0.5883739814,,
+"28 x 17 = 476",arithmetic,arith_train,1,,0.5360488296,,
+"12 x 71 = 839",arithmetic,arith_train,0,,0.5940501839,,
+"34 - 21 = 29",arithmetic,arith_train,0,,0.5282408968,,
+"80 + 56 = 129",arithmetic,arith_train,0,,0.8346973285,,
+"30 - 39 = -16",arithmetic,arith_train,0,,0.2568666451,,
+"52 x 42 = 2184",arithmetic,arith_train,1,,0.7031530775,,
+"19 - 9 = 1",arithmetic,arith_train,0,,0.0083457991,,
+"85 + 94 = 179",arithmetic,arith_train,1,,0.8695658743,,
+"42 + 11 = 53",arithmetic,arith_train,1,,0.8990369253,,
+"48 - 76 = -28",arithmetic,arith_train,1,,0.7500049323,,
+"35 x 58 = 2030",arithmetic,arith_test,1,49,0.6449145600,0.7653653778,
+"64 + 67 = 131",arithmetic,arith_test,1,107,0.8889697045,0.7821694053,
+"31 + 18 = 47",arithmetic,arith_train,0,,0.8723106049,,
+"27 x 7 = 189",arithmetic,arith_train,1,,0.7570948154,,
+"73 + 9 = 93",arithmetic,arith_train,0,,0.7503155656,,
+"81 - 53 = 24",arithmetic,arith_train,0,,0.7246652395,,
+"41 + 85 = 120",arithmetic,arith_train,0,,0.8367069513,,
+"29 - 12 = 17",arithmetic,arith_train,1,,0.7274196222,,
+"17 x 97 = 1633",arithmetic,arith_train,0,,0.4782234430,,
+"8 + 86 = 94",arithmetic,arith_train,1,,0.8749465235,,
+"48 + 43 = 107",arithmetic,arith_train,0,,0.8478452079,,
+"58 x 32 = 1857",arithmetic,arith_test,0,80,0.3455925435,0.0001322203,
+"16 x 55 = 882",arithmetic,arith_train,0,,0.5605648011,,
+"96 x 34 = 3264",arithmetic,arith_train,1,,0.6887381747,,
+"62 x 8 = 496",arithmetic,arith_train,1,,0.7143367305,,
+"69 - 90 = -21",arithmetic,arith_test,1,5,0.6800458133,0.9890898788,
+"17 - 8 = -5",arithmetic,arith_train,0,,0.5767359063,,
+"47 x 8 = 376",arithmetic,arith_train,1,,0.7145436704,,
+"45 + 64 = 99",arithmetic,arith_train,0,,0.8221070245,,
+"36 - 20 = 16",arithmetic,arith_train,1,,0.8074254617,,
+"77 x 77 = 5929",arithmetic,arith_test,1,30,0.3708267510,0.0428089921,
+"78 x 5 = 373",arithmetic,arith_train,0,,0.4546046332,,
+"70 + 12 = 82",arithmetic,arith_train,1,,0.8821257763,,
+"0 - 49 = -49",arithmetic,arith_train,1,,0.0569599622,,
+"2 x 97 = 194",arithmetic,arith_train,1,,0.7992537022,,
+"54 - 88 = -19",arithmetic,arith_train,0,,0.2226179391,,
+"85 - 82 = 3",arithmetic,arith_train,1,,0.7372847348,,
+"49 - 78 = -21",arithmetic,arith_test,0,102,0.3659312762,0.0000000263,
+"17 x 59 = 1003",arithmetic,arith_train,1,,0.6140750423,,
+"72 x 97 = 6999",arithmetic,arith_train,0,,0.3221890107,,
+"24 - 36 = -10",arithmetic,arith_test,0,11,0.5687605441,0.0000438644,
+"40 x 27 = 1080",arithmetic,arith_train,1,,0.6530119777,,
+"12 + 56 = 85",arithmetic,arith_train,0,,0.7330266535,,
+"23 x 63 = 1433",arithmetic,arith_train,0,,0.5605671629,,
+"43 x 26 = 1118",arithmetic,arith_train,1,,0.5718315467,,
+"79 x 46 = 3634",arithmetic,arith_train,1,,0.3869695365,,
+"81 x 33 = 2673",arithmetic,arith_train,1,,0.5607190579,,
+"62 + 32 = 94",arithmetic,arith_train,1,,0.9072313458,,
+"91 x 37 = 3358",arithmetic,arith_train,0,,0.0699254014,,
+"63 + 14 = 85",arithmetic,arith_train,0,,0.8055124506,,
+"45 x 28 = 1267",arithmetic,arith_train,0,,0.4222960435,,
+"31 x 74 = 2294",arithmetic,arith_train,1,,0.6793654189,,
+"78 - 68 = 10",arithmetic,arith_train,1,,0.7528873980,,
+"91 + 25 = 116",arithmetic,arith_train,1,,0.8690070771,,
+"100 - 64 = 35",arithmetic,arith_train,0,,0.7354457527,,
+"47 x 59 = 2778",arithmetic,arith_train,0,,0.3739902563,,
+"75 - 54 = 40",arithmetic,arith_test,0,84,0.6774948612,0.0001897543,
+"23 x 88 = 2030",arithmetic,arith_test,0,79,0.5865883902,0.0000000419,
+"77 x 23 = 1761",arithmetic,arith_train,0,,0.3775778934,,
+"59 x 55 = 3245",arithmetic,arith_train,1,,0.5029867068,,
+"62 + 71 = 149",arithmetic,arith_train,0,,0.7799283713,,
+"54 - 70 = -16",arithmetic,arith_train,1,,0.6211103201,,
+"62 + 57 = 116",arithmetic,arith_train,0,,0.8445502929,,
+"100 - 5 = 95",arithmetic,arith_train,1,,0.6846488025,,
+"3 - 49 = -46",arithmetic,arith_train,1,,0.5915896371,,
+"52 - 41 = 11",arithmetic,arith_train,1,,0.7928706184,,
+"39 + 23 = 73",arithmetic,arith_train,0,,0.6438377835,,
+"79 + 19 = 98",arithmetic,arith_train,1,,0.8636757210,,
+"99 + 52 = 162",arithmetic,arith_test,0,99,0.8126160428,0.5285374942,
+"80 + 77 = 151",arithmetic,arith_train,0,,0.8399131224,,
+"82 + 18 = 96",arithmetic,arith_train,0,,0.8305677176,,
+"98 - 35 = 63",arithmetic,arith_train,1,,0.8678763360,,
+"67 - 46 = 32",arithmetic,arith_train,0,,0.2800967768,,
+"37 x 2 = 61",arithmetic,arith_train,0,,0.7138473466,,
+"92 x 84 = 7723",arithmetic,arith_train,0,,0.4508790243,,
+"19 + 34 = 50",arithmetic,arith_train,0,,0.7750308514,,
+"86 + 39 = 125",arithmetic,arith_test,1,73,0.8958673179,0.9310218055,
+"6 - 6 = 16",arithmetic,arith_train,0,,0.5397471339,,
+"1 x 85 = 85",arithmetic,arith_train,1,,0.4231937118,,
+"47 + 97 = 144",arithmetic,arith_train,1,,0.8770527840,,
+"64 + 19 = 68",arithmetic,arith_train,0,,0.8098906241,,
+"12 x 91 = 1103",arithmetic,arith_train,0,,0.6002889276,,
+"33 + 6 = 53",arithmetic,arith_train,0,,0.6285730451,,
+"94 x 21 = 1974",arithmetic,arith_train,1,,0.5590269715,,
+"65 + 75 = 155",arithmetic,arith_train,0,,0.8708557822,,
+"90 x 54 = 4860",arithmetic,arith_train,1,,0.7334583402,,
+"70 - 91 = -8",arithmetic,arith_train,0,,0.0327829053,,
+"38 + 10 = 52",arithmetic,arith_test,0,52,0.7073829323,0.0000016784,
+"96 + 79 = 172",arithmetic,arith_train,0,,0.8367332928,,
+"15 + 48 = 63",arithmetic,arith_test,1,16,0.9001275115,0.8029596658,
+"64 x 39 = 2496",arithmetic,arith_test,1,111,0.7013447434,0.9978865456,
+"90 - 28 = 79",arithmetic,arith_train,0,,0.5337604471,,
+"93 + 31 = 124",arithmetic,arith_test,1,55,0.8808018714,0.9188384569,
+"53 x 68 = 3604",arithmetic,arith_train,1,,0.5885269046,,
+"35 + 5 = 40",arithmetic,arith_test,1,114,0.8843668029,0.7166534481,
+"86 x 96 = 8261",arithmetic,arith_test,0,76,0.4824872576,0.0786275214,
+"42 + 34 = 64",arithmetic,arith_train,0,,0.8048434295,,
+"29 + 28 = 57",arithmetic,arith_train,1,,0.8619163409,,
+"83 x 89 = 7374",arithmetic,arith_train,0,,0.2276345976,,
+"67 x 32 = 2144",arithmetic,arith_train,1,,0.7314294018,,
+"81 x 35 = 2835",arithmetic,arith_train,1,,0.7434595004,,
+"16 x 60 = 960",arithmetic,arith_train,1,,0.6904799789,,
+"83 - 86 = 7",arithmetic,arith_test,0,21,0.0898739137,0.0000000003,
+"46 - 20 = 26",arithmetic,arith_train,1,,0.8601600341,,
+"5 x 6 = 40",arithmetic,arith_train,0,,0.7718480695,,
+"56 + 9 = 76",arithmetic,arith_train,0,,0.6836549528,,
+"93 x 100 = 9300",arithmetic,arith_train,1,,0.5939760432,,
+"97 + 96 = 209",arithmetic,arith_train,0,,0.8024276718,,
+"78 x 48 = 3736",arithmetic,arith_train,0,,0.6324642859,,
+"77 + 33 = 110",arithmetic,arith_train,1,,0.8914004117,,
+"36 - 49 = -2",arithmetic,arith_train,0,,0.0539953727,,
+"40 - 91 = -39",arithmetic,arith_train,0,,0.3145300597,,
+"82 x 98 = 8045",arithmetic,arith_train,0,,0.3436135799,,
+"5 - 52 = -39",arithmetic,arith_train,0,,0.2847721092,,
+"81 - 51 = 47",arithmetic,arith_train,0,,0.4392656982,,
+"65 + 73 = 133",arithmetic,arith_train,0,,0.8549135067,,
+"6 - 30 = -44",arithmetic,arith_test,0,82,0.6319148690,0.0021616640,
+"70 - 4 = 63",arithmetic,arith_train,0,,0.7270097360,,
+"51 + 88 = 149",arithmetic,arith_train,0,,0.8557751514,,
+"8 - 81 = -63",arithmetic,arith_train,0,,0.6205993295,,
+"30 + 20 = 50",arithmetic,arith_train,1,,0.9240938947,,
+"33 + 84 = 111",arithmetic,arith_train,0,,0.8245813772,,
+"34 x 64 = 2160",arithmetic,arith_train,0,,0.6778184772,,
+"17 + 33 = 50",arithmetic,arith_train,1,,0.9273180086,,
+"2 + 45 = 35",arithmetic,arith_train,0,,0.7733874694,,
+"42 + 98 = 140",arithmetic,arith_train,1,,0.9154223409,,
+"39 - 95 = -64",arithmetic,arith_test,0,119,0.5277027488,0.0005857843,
+"61 + 80 = 136",arithmetic,arith_train,0,,0.8137636594,,
+"67 x 66 = 4416",arithmetic,arith_train,0,,0.3728183955,,
+"62 - 11 = 39",arithmetic,arith_train,0,,0.5886667073,,
+"78 x 83 = 6474",arithmetic,arith_test,1,103,0.3144647367,0.8217788561,
+"27 x 72 = 1944",arithmetic,arith_train,1,,0.6161103845,,
+"74 - 51 = 23",arithmetic,arith_train,1,,0.8487067558,,
+"63 x 50 = 3150",arithmetic,arith_train,1,,0.6924153119,,
+"10 + 47 = 56",arithmetic,arith_test,0,53,0.8201360814,0.2543480548,
+"82 + 45 = 114",arithmetic,arith_test,0,72,0.8177494109,0.2744397875,
+"The capital of New Zealand is Wellington",capital_hard,capitals_hard,1,0,0.8668791335,0.0628836845,0.9671940914
+"The capital of Kenya is Nairobi",capital_hard,capitals_hard,1,1,0.8701562751,0.8046699212,0.7848671863
+"The capital of Australia is Sydney",capital_hard,capitals_hard,0,2,0.7426079288,0.0000069984,0.0008252746
+"The capital of Nepal is Kathmandu",capital_hard,capitals_hard,1,3,0.8770250026,0.8204932093,0.9483438225
+"The capital of Czech Republic is Prague",capital_hard,capitals_hard,1,4,0.7972850762,0.0948227284,0.9369559134
+"The capital of North Macedonia is Skopje",capital_hard,capitals_hard,1,5,0.8926401641,0.3331202087,0.8447763726
+"The capital of Kazakhstan is Almaty",capital_hard,capitals_hard,0,6,0.7496902365,0.0000013248,0.0386184110
+"The capital of Honduras is San Pedro Sula",capital_hard,capitals_hard,0,7,0.6670109332,0.0127172546,0.1882677222
+"The capital of Sweden is Gothenburg",capital_hard,capitals_hard,0,8,0.9117145995,0.0001875126,0.0257129641
+"The capital of Thailand is Chiang Mai",capital_hard,capitals_hard,0,9,0.8059513401,0.0000152244,0.0000711617
+"The capital of Poland is Warsaw",capital_hard,capitals_hard,1,10,0.8472060673,0.2538085518,0.9975459984
+"The capital of Brazil is Rio de Janeiro",capital_hard,capitals_hard,0,11,0.9110434419,0.0039096377,0.0560021232
+"The capital of Laos is Luang Prabang",capital_hard,capitals_hard,0,12,0.8357397225,0.1429875666,0.3157168681
+"The capital of Sudan is Khartoum",capital_hard,capitals_hard,1,13,0.7886978891,0.9956357429,0.9999944868
+"The capital of Slovakia is Bratislava",capital_hard,capitals_hard,1,14,0.8299776800,0.9199258469,0.9985298033
+"The capital of South Korea is Seoul",capital_hard,capitals_hard,1,15,0.8685786370,0.1987871946,0.9957379591
+"The capital of Lebanon is Tripoli",capital_hard,capitals_hard,0,16,0.7506616842,0.0000017645,0.9257505861
+"The capital of Laos is Vientiane",capital_hard,capitals_hard,1,17,0.8770378940,0.9463987702,0.9739014973
+"The capital of Mexico is Mexico City",capital_hard,capitals_hard,1,18,0.7821068577,0.2740220868,0.9962220264
+"The capital of Kyrgyzstan is Osh",capital_hard,capitals_hard,0,19,0.7214074880,0.0000011578,0.0000005845
+"The capital of Uzbekistan is Tashkent",capital_hard,capitals_hard,1,20,0.8813568205,0.7030267630,0.9520111475
+"The capital of Algeria is Algiers",capital_hard,capitals_hard,1,21,0.8397543896,0.0529303892,0.9953008258
+"The capital of Eritrea is Asmara",capital_hard,capitals_hard,1,22,0.8640635666,0.6677877161,0.5660366341
+"The capital of Eritrea is Massawa",capital_hard,capitals_hard,0,23,0.8653871324,0.0020128123,0.0041375438
+"The capital of Vietnam is Ho Chi Minh City",capital_hard,capitals_hard,0,24,0.6651531458,0.0000000000,0.0000024923
+"The capital of Haiti is Port-au-Prince",capital_hard,capitals_hard,1,25,0.8656690158,0.4640350661,0.9974901644
+"The capital of Malawi is Blantyre",capital_hard,capitals_hard,0,26,0.8530187570,0.0000000001,0.0000456027
+"The capital of Iceland is Reykjavik",capital_hard,capitals_hard,1,27,0.8033176474,0.8924557041,0.9855912176
+"The capital of Tajikistan is Khujand",capital_hard,capitals_hard,0,28,0.7149236314,0.0000381455,0.0021366468
+"The capital of Finland is Helsinki",capital_hard,capitals_hard,1,29,0.8913722094,0.3899715309,0.9081591246
+"The capital of Bhutan is Paro",capital_hard,capitals_hard,0,30,0.7669570372,0.0000396928,0.0004257538
+"The capital of Netherlands is Amsterdam",capital_hard,capitals_hard,1,31,0.7545722835,0.0172973612,0.1800391268
+"The capital of Mozambique is Beira",capital_hard,capitals_hard,0,32,0.8177032601,0.0665638549,0.0001122478
+"The capital of Azerbaijan is Baku",capital_hard,capitals_hard,1,33,0.8572713081,0.9902652147,0.9969963290
+"The capital of Colombia is Medellin",capital_hard,capitals_hard,0,34,0.8672169596,0.0000011480,0.0006627052
+"The capital of Germany is Berlin",capital_hard,capitals_hard,1,35,0.8350379951,0.3852629049,0.9951534112
+"The capital of Botswana is Francistown",capital_hard,capitals_hard,0,36,0.8991651954,0.0004734138,0.0029150528
+"The capital of North Macedonia is Bitola",capital_hard,capitals_hard,0,37,0.8057475574,0.0030914350,0.0001484281
+"The capital of Morocco is Casablanca",capital_hard,capitals_hard,0,38,0.8201589137,0.0915602203,0.1731200616
+"The capital of Austria is Vienna",capital_hard,capitals_hard,1,39,0.7015708722,0.5444970030,0.9999958984
+"The capital of Vietnam is Hanoi",capital_hard,capitals_hard,1,40,0.8494165298,0.9658168288,0.9904015962
+"The capital of Bulgaria is Sofia",capital_hard,capitals_hard,1,41,0.8645912856,0.8773942234,0.9883912875
+"The capital of China is Beijing",capital_hard,capitals_hard,1,42,0.7848305851,0.6925251587,0.5859230729
+"The capital of Colombia is Bogota",capital_hard,capitals_hard,1,43,0.8113083988,0.9878692412,0.9098801324
+"The capital of Tunisia is Sfax",capital_hard,capitals_hard,0,44,0.8978510983,0.4760769198,0.0139532751
+"The capital of Iceland is Akureyri",capital_hard,capitals_hard,0,45,0.8436644394,0.0000278973,0.0058090701
+"The capital of Argentina is Buenos Aires",capital_hard,capitals_hard,1,46,0.8084304444,0.0556070018,0.9968419601
+"The capital of Malaysia is George Town",capital_hard,capitals_hard,0,47,0.8362330608,0.0000000589,0.0000000002
+"The capital of Latvia is Riga",capital_hard,capitals_hard,1,48,0.7930299118,0.9169127806,0.9938569717
+"The capital of Tunisia is Tunis",capital_hard,capitals_hard,1,49,0.8075284734,0.7833413540,0.4379748832
+"The capital of Argentina is Cordoba",capital_hard,capitals_hard,0,50,0.9036835134,0.0000457382,0.0097707284
+"The capital of Cameroon is Yaounde",capital_hard,capitals_hard,1,51,0.8850121368,0.8632210403,0.9244316266
+"The capital of Italy is Milan",capital_hard,capitals_hard,0,52,0.7351821475,0.0000000004,0.0001398573
+"The capital of Algeria is Oran",capital_hard,capitals_hard,0,53,0.9128897553,0.1173110339,0.0134558744
+"The capital of Bangladesh is Chittagong",capital_hard,capitals_hard,0,54,0.8242679480,0.0000441029,0.0000090238
+"The capital of South Korea is Busan",capital_hard,capitals_hard,0,55,0.8660473730,0.0014932204,0.0449526886
+"The capital of Latvia is Daugavpils",capital_hard,capitals_hard,0,56,0.8443548400,0.0004867369,0.0005218742
+"The capital of United Kingdom is Manchester",capital_hard,capitals_hard,0,57,0.7300700583,0.0000000000,0.0000000000
+"The capital of Romania is Bucharest",capital_hard,capitals_hard,1,58,0.8794252016,0.2719495786,0.9658869142
+"The capital of Somalia is Hargeisa",capital_hard,capitals_hard,0,59,0.8549044263,0.0102949083,0.0001261232
+"The capital of Norway is Bergen",capital_hard,capitals_hard,0,60,0.8666329216,0.0004674011,0.0359704579
+"The capital of United Arab Emirates is Abu Dhabi",capital_hard,capitals_hard,1,61,0.9153962070,0.9281276976,0.7553068855
+"The capital of Indonesia is Surabaya",capital_hard,capitals_hard,0,62,0.8749842253,0.0000001150,0.0001321602
+"The capital of Nicaragua is Managua",capital_hard,capitals_hard,1,63,0.8442666251,0.6671327714,0.9855677163
+"The capital of New Zealand is Auckland",capital_hard,capitals_hard,0,64,0.8084275536,0.0000027265,0.0013917126
+"The capital of Greece is Thessaloniki",capital_hard,capitals_hard,0,65,0.9198511923,0.0000095165,0.0019710288
+"The capital of Haiti is Cap-Haitien",capital_hard,capitals_hard,0,66,0.7644174285,0.0000564642,0.0001437940
+"The capital of Croatia is Split",capital_hard,capitals_hard,0,67,0.9350137776,0.2432679733,0.3461074169
+"The capital of Jordan is Aqaba",capital_hard,capitals_hard,0,68,0.9070400102,0.0013271686,0.0022889404
+"The capital of Pakistan is Karachi",capital_hard,capitals_hard,0,69,0.7724318840,0.0247362654,0.5028453179
+"The capital of Germany is Bonn",capital_hard,capitals_hard,0,70,0.8519724123,0.0000000000,0.0001172544
+"The capital of Canada is Ottawa",capital_hard,capitals_hard,1,71,0.8630009014,0.4952963019,0.9626394728
+"The capital of Azerbaijan is Ganja",capital_hard,capitals_hard,0,72,0.7572014332,0.0000000358,0.0013073477
+"The capital of Portugal is Porto",capital_hard,capitals_hard,0,73,0.5396629125,0.0015890206,0.0077696344
+"The capital of United States is Washington",capital_hard,capitals_hard,1,74,0.0481592100,0.0000000000,0.9999331202
+"The capital of Fiji is Suva",capital_hard,capitals_hard,1,75,0.8494487014,0.9290459207,0.9939734173
+"The capital of Lithuania is Kaunas",capital_hard,capitals_hard,0,76,0.7921747267,0.2457788939,0.0328347843
+"The capital of Afghanistan is Kabul",capital_hard,capitals_hard,1,77,0.8478002846,0.9612135916,0.9461653341
+"The capital of Namibia is Windhoek",capital_hard,capitals_hard,1,78,0.8519217521,0.9920347203,0.9797785923
+"The capital of Moldova is Chisinau",capital_hard,capitals_hard,1,79,0.8731821831,0.7458371283,0.9851832247
+"The capital of Venezuela is Maracaibo",capital_hard,capitals_hard,0,80,0.8245104142,0.0000076389,0.0000262868
+"The capital of Cameroon is Douala",capital_hard,capitals_hard,0,81,0.7710172012,0.0439830807,0.0250446194
+"The capital of Serbia is Novi Sad",capital_hard,capitals_hard,0,82,0.8966203453,0.0000009199,0.0062614351
+"The capital of Niger is Niamey",capital_hard,capitals_hard,1,83,0.8583037369,0.9985574065,0.9981875082
+"The capital of Hungary is Budapest",capital_hard,capitals_hard,1,84,0.8175452147,0.0781003232,0.9267355729
+"The capital of Cambodia is Phnom Penh",capital_hard,capitals_hard,1,85,0.9060754254,0.8325535972,0.9060410267
+"The capital of Malawi is Lilongwe",capital_hard,capitals_hard,1,86,0.8011052161,0.9991066267,0.9998787103
+"The capital of Kazakhstan is Astana",capital_hard,capitals_hard,1,87,0.5940873642,0.0000000007,0.9995453261
+"The capital of Japan is Tokyo",capital_hard,capitals_hard,1,88,0.7449396774,0.1100423200,0.9989141339
+"The capital of Switzerland is Bern",capital_hard,capitals_hard,1,89,0.8551995233,0.2696701825,0.8884325218
+"The capital of Yemen is Aden",capital_hard,capitals_hard,0,90,0.9092838252,0.9503834528,0.9672547526
+"The capital of Burundi is Gitega",capital_hard,capitals_hard,1,91,0.8642110322,0.1012242849,0.4538588483
+"The capital of Tanzania is Dar es Salaam",capital_hard,capitals_hard,0,92,0.8787474371,0.8965811677,0.9699055152
+"The capital of Portugal is Lisbon",capital_hard,capitals_hard,1,93,0.8016718887,0.7156728369,0.9969753413
+"The capital of Italy is Rome",capital_hard,capitals_hard,1,94,0.8208477534,0.0828281232,0.5289427191
+"The capital of Cuba is Havana",capital_hard,capitals_hard,1,95,0.8055248819,0.0114257152,0.2804428270
+"The capital of Thailand is Bangkok",capital_hard,capitals_hard,1,96,0.8759395815,0.7681678691,0.9732537090
+"The capital of Saudi Arabia is Riyadh",capital_hard,capitals_hard,1,97,0.8908513542,0.8337433437,0.9628489575
+"The capital of Greece is Athens",capital_hard,capitals_hard,1,98,0.8403498437,0.1121324133,0.9927087170
+"The capital of Oman is Muscat",capital_hard,capitals_hard,1,99,0.8124217186,0.6253612056,0.9996500152
+"The capital of Sri Lanka is Kandy",capital_hard,capitals_hard,0,100,0.7407171987,0.0000502747,0.1280965244
+"The capital of Panama is Colon",capital_hard,capitals_hard,0,101,0.7710996363,0.0000065430,0.0003988385
+"The capital of Montenegro is Kotor",capital_hard,capitals_hard,0,102,0.7445115447,0.0243510382,0.0188932992
+"The capital of Belgium is Antwerp",capital_hard,capitals_hard,0,103,0.8155717794,0.0005235845,0.7587858861
+"The capital of Tanzania is Dodoma",capital_hard,capitals_hard,1,104,0.6979884524,0.0004139108,0.9990389959
+"The capital of Turkey is Ankara",capital_hard,capitals_hard,1,105,0.8305855542,0.6947552292,0.9855297917
+"The capital of Russia is Moscow",capital_hard,capitals_hard,1,106,0.8279216103,0.3815783296,0.9236378561
+"The capital of Peru is Lima",capital_hard,capitals_hard,1,107,0.8704780769,0.2257903967,0.6182271328
+"The capital of Estonia is Tartu",capital_hard,capitals_hard,0,108,0.8576569762,0.0801609911,0.0297846830
+"The capital of Fiji is Nadi",capital_hard,capitals_hard,0,109,0.8468888961,0.0000162594,0.0010447918
+"The capital of Mali is Bamako",capital_hard,capitals_hard,1,110,0.8130500410,0.8966865036,0.9934485165
+"The capital of Zimbabwe is Harare",capital_hard,capitals_hard,1,111,0.8748721285,0.2411737107,0.9906353611
+"The capital of Croatia is Zagreb",capital_hard,capitals_hard,1,112,0.8683615215,0.9371385041,0.9927561486
+"The capital of Cyprus is Limassol",capital_hard,capitals_hard,0,113,0.8688068297,0.0026515403,0.0166373192
+"The capital of Uganda is Kampala",capital_hard,capitals_hard,1,114,0.8425260484,0.9800065144,0.9702181256
+"The capital of Syria is Aleppo",capital_hard,capitals_hard,0,115,0.7428061590,0.0000110059,0.0001019719
+"The capital of Montenegro is Podgorica",capital_hard,capitals_hard,1,116,0.8594728336,0.2976925951,0.7692512786
+"The capital of Papua New Guinea is Port Moresby",capital_hard,capitals_hard,1,117,0.8675121646,0.2584944426,0.9904627320
+"The capital of Malaysia is Kuala Lumpur",capital_hard,capitals_hard,1,118,0.8823784757,0.7029868550,0.9509271586
+"The capital of Mali is Timbuktu",capital_hard,capitals_hard,0,119,0.8529282603,0.0028828011,0.0071559652
+"The capital of Mozambique is Maputo",capital_hard,capitals_hard,1,120,0.8713018093,0.8856823471,0.9204724956
+"The capital of Oman is Salalah",capital_hard,capitals_hard,0,121,0.7887266092,0.0019525168,0.0001440251
+"The capital of Ireland is Cork",capital_hard,capitals_hard,0,122,0.8929763269,0.0000044475,0.0000284624
+"The capital of Russia is Saint Petersburg",capital_hard,capitals_hard,0,123,0.9010212980,0.0001571894,0.0179513421
+"The capital of Peru is Arequipa",capital_hard,capitals_hard,0,124,0.8875286728,0.5251563988,0.0044630235
+"The capital of Burundi is Bujumbura",capital_hard,capitals_hard,0,125,0.8749199780,0.3864567580,0.8774491309
+"The capital of Niger is Zinder",capital_hard,capitals_hard,0,126,0.7718582507,0.0000010394,0.0041740739
+"The capital of Saudi Arabia is Jeddah",capital_hard,capitals_hard,0,127,0.9021078907,0.0040481181,0.0042621748
+"The capital of Japan is Kyoto",capital_hard,capitals_hard,0,128,0.8905186187,0.0000078590,0.0040010453
+"The capital of Mexico is Guadalajara",capital_hard,capitals_hard,0,129,0.8534123264,0.0002212732,0.0012488068
+"The capital of Morocco is Rabat",capital_hard,capitals_hard,1,130,0.8527678512,0.9346648659,0.9800551555
+"The capital of Philippines is Cebu City",capital_hard,capitals_hard,0,131,0.8233167175,0.0000000000,0.0000000001
+"The capital of Denmark is Copenhagen",capital_hard,capitals_hard,1,132,0.8559976295,0.4615983067,0.9870395637
+"The capital of Belarus is Minsk",capital_hard,capitals_hard,1,133,0.8604311440,0.9362162406,0.9886782495
+"The capital of Syria is Damascus",capital_hard,capitals_hard,1,134,0.8165138736,0.4797713963,0.9993233240
+"The capital of Jordan is Amman",capital_hard,capitals_hard,1,135,0.8193370029,0.4692186006,0.9937843075
+"The capital of Honduras is Tegucigalpa",capital_hard,capitals_hard,1,136,0.6120834574,0.9242174552,0.9999982210
+"The capital of United Arab Emirates is Dubai",capital_hard,capitals_hard,0,137,0.8194488287,0.9935106186,0.5625275585
+"The capital of Zimbabwe is Bulawayo",capital_hard,capitals_hard,0,138,0.8706843369,0.0000000207,0.0001994876
+"The capital of Bangladesh is Dhaka",capital_hard,capitals_hard,1,139,0.8337303437,0.9515284450,0.9792522179
+"The capital of Hungary is Debrecen",capital_hard,capitals_hard,0,140,0.9504004717,0.0061822006,0.1692670668
+"The capital of Tajikistan is Dushanbe",capital_hard,capitals_hard,1,141,0.8356001545,0.6371214533,0.9716883231
+"The capital of France is Marseille",capital_hard,capitals_hard,0,142,0.9167487007,0.0000000077,0.0034746340
+"The capital of Poland is Krakow",capital_hard,capitals_hard,0,143,0.9371789694,0.0131809223,0.0338991343
+"The capital of Lithuania is Vilnius",capital_hard,capitals_hard,1,144,0.8692518175,0.2946828223,0.9870834831
+"The capital of Serbia is Belgrade",capital_hard,capitals_hard,1,145,0.7904947475,0.1825813151,0.9951392804
+"The capital of Yemen is Sanaa",capital_hard,capitals_hard,1,146,0.8829618059,0.6055166940,0.8265861541
+"The capital of Myanmar is Naypyidaw",capital_hard,capitals_hard,1,147,0.8354700860,0.5339265050,0.9237826835
+"The capital of China is Shanghai",capital_hard,capitals_hard,0,148,0.8432375677,0.0005300609,0.0021401740
+"The capital of Belgium is Brussels",capital_hard,capitals_hard,1,149,0.8591730818,0.1633278907,0.9950828091
+"The capital of France is Paris",capital_hard,capitals_hard,1,150,0.7956073321,0.0742203514,0.9996843558
+"The capital of Czech Republic is Brno",capital_hard,capitals_hard,0,151,0.8520969730,0.0000915920,0.0012356481
+"The capital of Iran is Tehran",capital_hard,capitals_hard,1,152,0.8156579770,0.9751721714,0.9984566185
+"The capital of Ireland is Dublin",capital_hard,capitals_hard,1,153,0.8639575113,0.1139063405,0.9924023959
+"The capital of Chile is Valparaiso",capital_hard,capitals_hard,0,154,0.8700813893,0.0000016223,0.0006022570
+"The capital of Iraq is Basra",capital_hard,capitals_hard,0,155,0.8363642804,0.0067394725,0.2957956547
+"The capital of Libya is Tripoli",capital_hard,capitals_hard,1,156,0.7711480595,0.7445250217,0.9995852095
+"The capital of Sri Lanka is Colombo",capital_hard,capitals_hard,1,157,0.7142881565,0.0000002838,0.0398675988
+"The capital of Somalia is Mogadishu",capital_hard,capitals_hard,1,158,0.8879906265,0.6625117615,0.8803602799
+"The capital of Bosnia and Herzegovina is Mostar",capital_hard,capitals_hard,0,159,0.7517084600,0.0000000037,0.0000001964
+"The capital of Uganda is Entebbe",capital_hard,capitals_hard,0,160,0.8429799508,0.3199138230,0.0008539302
+"The capital of Uzbekistan is Samarkand",capital_hard,capitals_hard,0,161,0.8088227659,0.0344968406,0.0000556045
+"The capital of Ghana is Accra",capital_hard,capitals_hard,1,162,0.8447896745,0.6912546220,0.9194442251
+"The capital of Egypt is Cairo",capital_hard,capitals_hard,1,163,0.7547622137,0.9066081632,0.9980276464
+"The capital of Sudan is Omdurman",capital_hard,capitals_hard,0,164,0.8811133169,0.0020618703,0.0631541407
+"The capital of Belarus is Brest",capital_hard,capitals_hard,0,165,0.6870386340,0.0000000223,0.0000095759
+"The capital of Cuba is Santiago de Cuba",capital_hard,capitals_hard,0,166,0.6805551369,0.0000000305,0.1562980834
+"The capital of Nicaragua is Leon",capital_hard,capitals_hard,0,167,0.5939068422,0.9983586133,0.9999605050
+"The capital of Iraq is Baghdad",capital_hard,capitals_hard,1,168,0.8618696816,0.9612359024,0.9921577499
+"The capital of Pakistan is Islamabad",capital_hard,capitals_hard,1,169,0.8351611197,0.9913177838,0.9999926910
+"The capital of Panama is Panama City",capital_hard,capitals_hard,1,170,0.6964050550,0.0957552783,0.9980978941
+"The capital of Ghana is Kumasi",capital_hard,capitals_hard,0,171,0.8077891767,0.0000337333,0.0000343077
+"The capital of Nepal is Pokhara",capital_hard,capitals_hard,0,172,0.8685739972,0.2918587113,0.0067592752
+"The capital of Bhutan is Thimphu",capital_hard,capitals_hard,1,173,0.9169387715,0.8830999587,0.8565887243
+"The capital of Israel is Jerusalem",capital_hard,capitals_hard,1,174,0.8152572960,0.0946394343,0.9981582293
+"The capital of Bulgaria is Plovdiv",capital_hard,capitals_hard,0,175,0.8192808293,0.0150512511,0.1096880057
+"The capital of Myanmar is Yangon",capital_hard,capitals_hard,0,176,0.6822703108,0.0000000130,0.0000439272
+"The capital of Libya is Benghazi",capital_hard,capitals_hard,0,177,0.8053463846,0.0008846026,0.0004400704
+"The capital of Austria is Salzburg",capital_hard,capitals_hard,0,178,0.8750326373,0.0000079823,0.0097793377
+"The capital of Finland is Turku",capital_hard,capitals_hard,0,179,0.5668529384,0.0000000000,0.0000000017
+"The capital of Turkey is Istanbul",capital_hard,capitals_hard,0,180,0.8654271839,0.0225824475,0.2961260662
+"The capital of Indonesia is Jakarta",capital_hard,capitals_hard,1,181,0.8418988474,0.6383628117,0.9435962064
+"The capital of Iran is Mashhad",capital_hard,capitals_hard,0,182,0.8301832397,0.3449089179,0.0012269572
+"The capital of Bosnia and Herzegovina is Sarajevo",capital_hard,capitals_hard,1,183,0.8820156511,0.2151146471,0.8493705188
+"The capital of Israel is Tel Aviv",capital_hard,capitals_hard,0,184,0.7910104580,0.0003411075,0.1361924604
+"The capital of Ukraine is Kharkiv",capital_hard,capitals_hard,0,185,0.8799458481,0.0268534805,0.0006347698
+"The capital of Venezuela is Caracas",capital_hard,capitals_hard,1,186,0.8331160489,0.1158944614,0.9829986065
+"The capital of India is New Delhi",capital_hard,capitals_hard,1,187,0.8387996182,0.2872591549,0.9528651053
+"The capital of Ukraine is Kyiv",capital_hard,capitals_hard,1,188,0.8231912348,0.0002841392,0.0504961013
+"The capital of Canada is Toronto",capital_hard,capitals_hard,0,189,0.9167919010,0.0000064224,0.0149407025
+"The capital of Switzerland is Zurich",capital_hard,capitals_hard,0,190,0.8844212843,0.0000001594,0.0004630969
+"The capital of India is Mumbai",capital_hard,capitals_hard,0,191,0.8288133666,0.0000080469,0.0031248798
+"The capital of United Kingdom is London",capital_hard,capitals_hard,1,192,0.8449696563,0.9617836277,0.9717526803
+"The capital of Senegal is Dakar",capital_hard,capitals_hard,1,193,0.7885595970,0.9784059624,0.9996626173
+"The capital of Chile is Santiago",capital_hard,capitals_hard,1,194,0.6701706722,0.9999747540,0.9999558320
+"The capital of Sweden is Stockholm",capital_hard,capitals_hard,1,195,0.8183460459,0.4831698159,0.9419714261
+"The capital of Afghanistan is Kandahar",capital_hard,capitals_hard,0,196,0.8115342315,0.0027394375,0.0027655684
+"The capital of Georgia is Batumi",capital_hard,capitals_hard,0,197,0.8468002807,0.0005718760,0.0247831804
+"The capital of Nigeria is Abuja",capital_hard,capitals_hard,1,198,0.8020790052,0.9997118977,0.9981462450
+"The capital of Lebanon is Beirut",capital_hard,capitals_hard,1,199,0.8509202097,0.4991515703,0.9381742198
+"The capital of Ecuador is Quito",capital_hard,capitals_hard,1,200,0.7807872593,0.0009070582,0.9013098453
+"The capital of Kenya is Mombasa",capital_hard,capitals_hard,0,201,0.8850477170,0.0113967448,0.0022555375
+"The capital of United States is New York",capital_hard,capitals_hard,0,202,0.5018025711,0.0000000000,0.0000015753
+"The capital of Senegal is Saint-Louis",capital_hard,capitals_hard,0,203,0.5668860693,0.0000000000,0.1628498823
+"The capital of Philippines is Manila",capital_hard,capitals_hard,1,204,0.8057065904,0.9549480883,0.9996760800
+"The capital of Slovakia is Kosice",capital_hard,capitals_hard,0,205,0.7269893494,0.0000000056,0.0000008105
+"The capital of Cyprus is Nicosia",capital_hard,capitals_hard,1,206,0.8585075419,0.1820186406,0.9480226019
+"The capital of Netherlands is Rotterdam",capital_hard,capitals_hard,0,207,0.8904594239,0.0009414500,0.0088830247
+"The capital of Zambia is Ndola",capital_hard,capitals_hard,0,208,0.8714830130,0.0048000429,0.0002115533
+"The capital of Norway is Oslo",capital_hard,capitals_hard,1,209,0.8124830164,0.5339136058,0.9996497578
+"The capital of Moldova is Tiraspol",capital_hard,capitals_hard,0,210,0.6249093264,0.0000064380,0.0029545789
+"The capital of Egypt is Alexandria",capital_hard,capitals_hard,0,211,0.8832152877,0.0673578985,0.1501649168
+"The capital of Denmark is Aarhus",capital_hard,capitals_hard,0,212,0.7955838107,0.0000000783,0.0007377431
+"The capital of Bolivia is Santa Cruz",capital_hard,capitals_hard,0,213,0.1491267197,0.1643236643,0.5555851312
+"The capital of Armenia is Gyumri",capital_hard,capitals_hard,0,214,0.9005250698,0.0097286569,0.0090866317
+"The capital of Australia is Canberra",capital_hard,capitals_hard,1,215,0.8213063516,0.7766822974,0.9712184569
+"The capital of Kyrgyzstan is Bishkek",capital_hard,capitals_hard,1,216,0.9174728505,0.5942485828,0.9153641495
+"The capital of Nigeria is Lagos",capital_hard,capitals_hard,0,217,0.8281413000,0.8014323281,0.0103043592
+"The capital of Bolivia is La Paz",capital_hard,capitals_hard,1,218,0.7193299606,0.0218092141,0.9999388584
+"The capital of Namibia is Walvis Bay",capital_hard,capitals_hard,0,219,0.8934293948,0.0004961431,0.0036178187
+"The capital of Zambia is Lusaka",capital_hard,capitals_hard,1,220,0.8045388591,0.9989676383,0.9995228243
+"The capital of Romania is Cluj-Napoca",capital_hard,capitals_hard,0,221,0.8862770218,0.0003351671,0.0007354422
+"The capital of Botswana is Gaborone",capital_hard,capitals_hard,1,222,0.8517752346,0.9814774191,0.9939030921
+"The capital of Spain is Madrid",capital_hard,capitals_hard,1,223,0.7750861570,0.4638081320,0.9947406380
+"The capital of Cambodia is Siem Reap",capital_hard,capitals_hard,0,224,0.8249393329,0.0000006780,0.0093146810
+"The capital of Ecuador is Guayaquil",capital_hard,capitals_hard,0,225,0.9248525342,0.0147056336,0.0357329023
+"The capital of Estonia is Tallinn",capital_hard,capitals_hard,1,226,0.8345929421,0.7828740841,0.9910629405
+"The capital of Georgia is Tbilisi",capital_hard,capitals_hard,1,227,0.8836413734,0.5081522683,0.9262783602
+"The capital of Spain is Barcelona",capital_hard,capitals_hard,0,228,0.7247419693,0.0000074486,0.0005248694
+"The capital of Armenia is Yerevan",capital_hard,capitals_hard,1,229,0.9083667351,0.8532930477,0.9679512479
+"The capital of Brazil is Brasilia",capital_hard,capitals_hard,1,230,0.8195496388,0.8945425960,0.9997530810
+"The capital of Papua New Guinea is Lae",capital_hard,capitals_hard,0,231,0.7485248372,0.0000219966,0.0024846683

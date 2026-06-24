@@ -1,0 +1,7 @@
+model,task,arm,auc,auc_lo,auc_hi,n
+mistralai/Mistral-7B-Instruct-v0.3,easy_reference,in_format,0.965800,0.929800,0.992100,120
+mistralai/Mistral-7B-Instruct-v0.3,easy_reference,cross_format,0.979500,0.961000,0.993600,300
+mistralai/Mistral-7B-Instruct-v0.3,easy_reference,internal,0.996200,0.990700,0.999600,300
+mistralai/Mistral-7B-Instruct-v0.3,hard_this_run,in_format,0.965833,0.929783,0.992082,120
+mistralai/Mistral-7B-Instruct-v0.3,hard_this_run,cross_format,0.903835,0.857599,0.943280,232
+mistralai/Mistral-7B-Instruct-v0.3,hard_this_run,internal,0.976219,0.952794,0.993666,232

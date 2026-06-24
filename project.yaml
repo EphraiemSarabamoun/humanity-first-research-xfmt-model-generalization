@@ -1,0 +1,33 @@
+# Project record source. The record.docx is generated from this + references.bib.
+name: xfmt-model-generalization
+title: "Format-Specific Error Awareness Is Model-Dependent and Direction-Dependent: A Three-Family Study with a 100-Seed Robustness Test"
+question: >
+  The cross-format error-awareness study found that a token-level wrongness
+  probe trained on arithmetic statements barely transfers to capital-city
+  statements on Qwen2.5-7B-Instruct, while an exact replication on
+  Llama-3.1-8B-Instruct transferred cleanly. Is the portability of a model's
+  error-awareness signal a property of the model, the method, the training
+  direction, or the target difficulty? We hold the published pipeline fixed and
+  extend it to three model families (adding Mistral-7B-Instruct-v0.3), both
+  training directions (arithmetic to capitals and the reverse), and a hard
+  same-country-confusable-city target, then refit every probe under 100 random
+  split seeds to separate pipeline properties from single-seed artifacts.
+stage: write
+status: "Synthesis revised after the adversarial reviewer panel (3 overclaims fixed). Headline now leads with 100-seed medians, not seed-42: forward median cross-AUC 0.5525 (Qwen, 29% of seeds below chance), 0.9826 (Llama), 0.9431 (Mistral). Reverse: the clean-transfer families' wrongness DIRECTION inverts (median naive 0.4322 Llama / 0.3982 Mistral, 99% below chance); reframed as a sign flip, not a useless probe: polarity-corrected (1-AUC) recovers 0.5678 / 0.6018, still well below the in-format ceiling. Qwen keeps its reverse direction (0.7043). Hard target (a DIFFERENT country set, so difficulty is confounded with identity, demoted to suggestive): Qwen median 0.3175 (corrected 0.6825), Llama 0.9883, Mistral 0.8079. Llama's hard cross-AUC nominally exceeding its own ceiling is flagged as a leakage-optimistic-control artifact, not a real exceedance. All numbers recomputed from per-example token distributions; recompute.py asserts each headline against its per-run anchor and stays byte-identical. Verdict: portability is model-dependent and direction-dependent, the wrongness direction is itself format-specific, and it is not predictable from a training-time selected-token statistic (Spearman 0.300)."
+tags:
+  - error-awareness
+  - deception-detection
+  - probing
+  - transfer
+  - model-generalization
+  - robustness
+  - calibration
+  - ai-safety
+collaborators:
+  - "Ephraiem Sarabamoun"
+model: "Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct, Mistral-7B-Instruct-v0.3"
+links:
+  code_local: "~/projects/xfmt-model-generalization"
+  parent_study: "~/projects/cross-format-error-awareness"
+  compute: "single consumer GPU (RTX 5090), bfloat16; torch cu130, transformers 4.57; probe analysis CPU-only (scikit-learn). Models: Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct, Mistral-7B-Instruct-v0.3"
+references_bib: references.bib

@@ -1,0 +1,28 @@
+# Hard-task error-awareness transfer — rigorous summary
+
+Model: Qwen/Qwen2.5-7B-Instruct
+Target task: hard capitals (same-country confusable cities); probe trained on arithmetic.
+Features: top-50 tokens by |Cohen's d| on arithmetic train; logistic regression.
+Bootstrap: 2000 resamples, percentile 95% CI, seed 42.
+
+## IN-FORMAT (held-out arithmetic test, 20%)
+  AUC-ROC = 0.9683  (95% CI 0.9352-0.9928, n=120)
+
+## CROSS-FORMAT-HARD (all hard-capital statements)
+  AUC-ROC = 0.3372  (95% CI 0.2651-0.4164, n=232)
+
+## Transfer gap
+  in-format minus cross-format-hard AUC = +0.6311
+
+## Secondary diagnostics
+  hard-capitals-internal AUC (5-fold OOF within hard capitals) = 0.9758 (95% CI 0.9533-0.9937, n=232)
+  mean P('.')  arithmetic:    correct=0.921  incorrect=0.567  (gap=+0.354)
+  mean P('.')  hard capitals: correct=0.976  incorrect=0.974  (gap=+0.002)
+
+## Verdict
+  The arithmetic-trained error-awareness classifier does NOT transfer to hard capital-city statements: cross-format AUC is at or near chance even though the task itself is learnable, so the signal it learns is format-specific.
+
+## Comparison with the easy-capitals run (published Qwen2.5-7B-Instruct run, random-wrong-capital falsehoods)
+  easy in-format AUC = 0.9683 (95% CI 0.9352-0.9928, n=120)
+  easy cross-format AUC = 0.6490 (95% CI 0.5834-0.7075, n=300)
+  easy capitals-internal AUC = 0.9905 (95% CI 0.9796-0.9980, n=300)

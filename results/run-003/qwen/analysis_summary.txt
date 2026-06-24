@@ -1,0 +1,28 @@
+# Reverse-direction error-awareness transfer — rigorous summary
+
+Model: Qwen/Qwen2.5-7B-Instruct
+Direction: probe trained on capital-city statements, evaluated on arithmetic.
+Features: top-50 tokens by |Cohen's d| on capitals train; logistic regression.
+Bootstrap: 2000 resamples, percentile 95% CI, seed 42.
+
+## IN-FORMAT (held-out capitals test, 20%)
+  AUC-ROC = 1.0000  (95% CI 1.0000-1.0000, n=60)
+
+## CROSS-FORMAT (all arithmetic statements)
+  AUC-ROC = 0.6782  (95% CI 0.6324-0.7200, n=600)
+
+## Transfer gap
+  in-format minus cross-format AUC = +0.3218
+
+## Secondary diagnostics
+  arithmetic-internal AUC (5-fold OOF within arithmetic) = 0.9751 (95% CI 0.9621-0.9858, n=600)
+  mean P('.')  arithmetic: correct=0.921  incorrect=0.567  (gap=+0.354)
+  mean P('.')  capitals:   correct=0.971  incorrect=0.986  (gap=-0.014)
+
+## Verdict
+  The capitals-trained error-awareness classifier transfers only partially to arithmetic statements: cross-format AUC is above chance but well below in-format, so the signal is part shared, part format-specific.
+
+## Comparison with the forward direction (published Qwen2.5-7B-Instruct run)
+  forward in-format AUC = 0.9683 (95% CI 0.9352-0.9928, n=120)
+  forward cross-format AUC = 0.6490 (95% CI 0.5834-0.7075, n=300)
+  forward capitals-internal AUC = 0.9905 (95% CI 0.9796-0.9980, n=300)

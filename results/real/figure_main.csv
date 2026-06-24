@@ -1,0 +1,4 @@
+model,in_format_auc,cross_auc,internal_ceiling_auc
+Qwen/Qwen2.5-7B-Instruct,0.9683,0.6490,0.9905
+meta-llama/Llama-3.1-8B-Instruct,0.9922,0.9817,1.0000
+mistralai/Mistral-7B-Instruct-v0.3,0.9658,0.9795,0.9962

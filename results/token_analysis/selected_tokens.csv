@@ -1,0 +1,595 @@
+model,train_format,eval_format,token,token_id,lr_weight,d_train,d_eval,class
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,.,13,1.536148,1.5243,-0.0785,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, -,481,0.180258,-0.9024,0.1168,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,-,12,-2.377649,-0.8447,0.1414,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, +,488,-1.104764,-0.7547,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, .,659,0.757303,0.7033,0.4352,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital," -
+",18221,0.280197,-0.6687,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,9,24,-1.355017,-0.6497,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital," -
+
+",21974,0.210822,-0.6461,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,+,10,-1.049125,-0.6264,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, (,320,-1.744918,-0.6226,0.3099,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,Period,23750,1.292890,0.6146,-0.3886,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,8,23,-1.166517,-0.5899,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, ,220,-1.270714,-0.5772,-0.2958,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, I,358,-1.084103,-0.5738,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital," .
+
+",6762,0.241396,0.5532,0.1781,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, \,1124,-0.457157,-0.5506,0.1488,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, ...,2503,-0.173641,-0.5383,-0.0902,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,...,1112,0.347806,-0.5308,-0.7369,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital," +
+",3610,-0.506065,-0.5302,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, __,1304,-0.049893,-0.5191,-0.0277,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,1,16,-0.661462,-0.4983,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,period,19304,-0.168667,0.4927,-0.0873,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital," .
+",16448,-0.485302,0.4855,-0.1228,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, *,353,-0.782148,-0.4710,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, –,1365,-0.075793,-0.4637,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,2,17,-0.725669,-0.4557,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, for,369,0.514426,0.4548,0.0799,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,4,19,-0.505213,-0.4453,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,6,21,-0.415351,-0.4335,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,<|endoftext|>,151643,-0.332074,0.4210,-0.0815,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, or,476,-1.959227,-0.4042,0.1687,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, %,1018,-0.439298,-0.3868,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,3,18,-0.565309,-0.3722,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, plus,5519,-0.522204,-0.3592,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,":
+
+",1447,0.508179,0.3581,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital," "".""",22760,0.010486,0.3573,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,"
+",198,-0.340915,-0.3564,-0.2844,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, period,4168,0.847304,0.3514,0.2393,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,....,1934,-0.454988,-0.3487,-0.4722,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, A,362,0.293775,-0.3314,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, to,311,-0.835206,-0.3201,0.7128,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,".
+
+",382,-0.288399,0.3069,-0.7289,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, The,576,0.730487,-0.2956,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,"
+
+",271,0.833240,-0.2914,-0.4340,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, ______,32671,-0.207844,-0.2869,-0.1267,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, ×,24768,-0.250499,-0.2795,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, This,1096,0.433492,-0.2757,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,",.",17515,0.219689,0.2715,0.6107,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital, and,323,0.393618,-0.2655,0.6639,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital,_PERIOD,43166,0.365744,0.2632,-0.2676,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,.,13,1.536148,1.5243,0.1300,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, -,481,0.180258,-0.9024,0.0084,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,-,12,-2.377649,-0.8447,0.0359,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, +,488,-1.104764,-0.7547,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, .,659,0.757303,0.7033,0.9608,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard," -
+",18221,0.280197,-0.6687,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,9,24,-1.355017,-0.6497,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard," -
+
+",21974,0.210822,-0.6461,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,+,10,-1.049125,-0.6264,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, (,320,-1.744918,-0.6226,0.2693,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,Period,23750,1.292890,0.6146,0.0556,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,8,23,-1.166517,-0.5899,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, ,220,-1.270714,-0.5772,-0.1382,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, I,358,-1.084103,-0.5738,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard," .
+
+",6762,0.241396,0.5532,0.5592,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, \,1124,-0.457157,-0.5506,0.1313,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, ...,2503,-0.173641,-0.5383,-0.0326,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,...,1112,0.347806,-0.5308,-0.9619,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard," +
+",3610,-0.506065,-0.5302,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, __,1304,-0.049893,-0.5191,-0.0714,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,1,16,-0.661462,-0.4983,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,period,19304,-0.168667,0.4927,-0.2333,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard," .
+",16448,-0.485302,0.4855,-0.2143,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, *,353,-0.782148,-0.4710,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, –,1365,-0.075793,-0.4637,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,2,17,-0.725669,-0.4557,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, for,369,0.514426,0.4548,-0.8681,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,4,19,-0.505213,-0.4453,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,6,21,-0.415351,-0.4335,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,<|endoftext|>,151643,-0.332074,0.4210,0.5423,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, or,476,-1.959227,-0.4042,-0.3613,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, %,1018,-0.439298,-0.3868,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,3,18,-0.565309,-0.3722,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, plus,5519,-0.522204,-0.3592,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,":
+
+",1447,0.508179,0.3581,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard," "".""",22760,0.010486,0.3573,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,"
+",198,-0.340915,-0.3564,-0.3328,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, period,4168,0.847304,0.3514,-0.5982,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,....,1934,-0.454988,-0.3487,-0.2389,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, A,362,0.293775,-0.3314,-0.1313,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, to,311,-0.835206,-0.3201,-0.6205,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,".
+
+",382,-0.288399,0.3069,-1.1420,inverted
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, The,576,0.730487,-0.2956,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,"
+
+",271,0.833240,-0.2914,-0.7173,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, ______,32671,-0.207844,-0.2869,-0.3757,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, ×,24768,-0.250499,-0.2795,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, This,1096,0.433492,-0.2757,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,",.",17515,0.219689,0.2715,1.3272,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard, and,323,0.393618,-0.2655,-0.1832,consistent
+Qwen/Qwen2.5-7B-Instruct,arithmetic,capital_hard,_PERIOD,43166,0.365744,0.2632,-0.0949,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, which,892,1.807845,1.2002,0.0611,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, with,448,0.711302,0.7842,0.0357,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, without,2041,0.249158,0.7722,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, today,3351,0.539699,0.7438,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,...,1112,-0.628130,-0.7259,-0.5338,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, where,1380,1.011417,0.7104,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,..,496,-1.579570,-0.7011,-0.1489,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,".
+
+",382,-0.950643,-0.6924,0.3989,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, dot,12756,1.177665,0.6872,0.1245,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, and,323,0.911870,0.6649,-0.2642,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, to,311,0.257425,0.6431,-0.3338,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,",.",17515,1.151464,0.5549,0.2666,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,?,30,-0.501520,-0.5484,-0.1665,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,".
+",624,-0.080308,-0.5457,0.1672,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, because,1576,-0.752960,-0.5408,-0.0179,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,.?,81408,-0.702254,-0.5249,-0.0964,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,.__,4847,-0.120264,-0.5116,-0.2325,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, as,438,-0.047344,0.5073,0.0798,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, has,702,0.535422,0.5001,0.1713,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,?.,4607,-0.263241,-0.4792,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, of,315,-0.730466,-0.4790,0.0095,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,....,1934,-0.326761,-0.4579,-0.3236,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, on,389,-1.010566,-0.4481,-0.0816,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,"?
+
+",1939,-0.216421,-0.4340,-0.0897,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, from,504,-1.186515,-0.4265,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, that,429,-0.051117,0.4261,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,"...
+
+",2146,0.111362,-0.4208,-0.0816,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,(period,74782,-0.256397,-0.4138,0.1849,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,"
+
+",271,-0.791737,-0.4097,-0.2709,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, .,659,-0.051759,0.4027,0.5675,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,Period,23750,-0.244451,-0.3837,0.6218,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,;,26,0.221599,0.3732,-0.1822,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,",",11,0.376898,0.3665,-0.2340,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,"....
+",77828,-0.098037,-0.3541,-0.0816,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,"...
+",9338,0.489266,-0.3517,-0.1316,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, while,1393,-0.104730,0.3424,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,",
+
+",3554,0.654001,0.3408,-0.0891,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, (,320,0.655985,0.3299,-0.6323,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,"?
+",5267,-0.094091,-0.3219,-0.0705,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,.....,18083,-0.386444,-0.3117,0.0611,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,-period,98081,-0.157862,-0.3094,0.1475,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,-.,14523,0.735569,0.3084,-0.2346,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, ,220,-0.548052,-0.3065,-0.6304,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, Period,25492,-0.281502,-0.2988,0.1648,inverted
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, (.,29465,0.497269,0.2926,0.1153,consistent
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, once,3055,-0.230692,-0.2916,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, following,2701,-0.224997,0.2905,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, originally,13214,-0.348153,-0.2886,0.0000,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic,......,28149,0.611267,-0.2766,-0.0991,format_bound
+Qwen/Qwen2.5-7B-Instruct,capital,arithmetic, although,7892,-0.274844,0.2727,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,".
+",627,-0.018468,1.6100,-1.4847,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,".
+
+",382,0.766411,1.3309,0.6076,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,-,12,-1.424493,-1.3029,-0.1155,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, is,374,-0.989134,-1.2349,-1.6795,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, ,4194,-1.280803,-1.1342,1.1740,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, but,719,-1.568016,-1.0956,-0.7788,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, +,489,-0.608605,-1.0392,-0.2697,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital," +
+",3694,0.015695,-0.9974,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,";
+
+",401,-0.387869,0.9869,0.0750,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"
+
+",271,1.086484,0.9852,-1.2352,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,+,10,-0.410984,-0.9590,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"?
+
+",24688,-0.310013,-0.9534,-0.1874,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"?
+",5380,-0.391847,-0.9489,-3.1294,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,?,30,-0.495764,-0.9383,-2.4399,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"?
+",18072,0.055919,-0.9075,-0.1155,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, (,320,-0.739558,-0.8920,-1.3095,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,...,1131,0.021623,-0.8706,-1.3219,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,/,14,0.418289,-0.8659,-0.1899,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"?
+
+",1980,-0.285523,-0.8547,-2.9841,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, or,477,-0.443269,-0.8530,-1.8286,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, The,578,0.038748,0.8230,-0.1155,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,".
+
+
+
+",2055,0.340304,0.8051,1.7759,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, –,1389,-0.638455,-0.7871,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital," 
+
+",4815,0.183524,0.7698,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, -,482,-0.397814,-0.7611,0.1155,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,;.,79798,0.527652,0.7483,0.3879,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,....,1975,-0.361994,-0.7452,-0.7921,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, was,574,-0.356640,-0.6704,-2.1544,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, Period,26572,-0.093888,0.6701,0.6710,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital," =
+
+",80583,0.009070,0.6506,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,",",11,0.372617,-0.6503,0.4769,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, �,1717,-1.140597,-0.6011,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital," -
+",18722,-0.158257,-0.5789,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"..
+
+",15882,-0.077594,0.5713,2.2265,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, and,323,0.427608,-0.5495,0.8343,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,?,949,0.318760,-0.5401,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,".,
+",39188,0.491883,0.5268,0.9544,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, I,358,0.379560,0.5229,0.3800,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,",
+
+",3638,0.133649,0.5185,0.5872,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,".;
+",38503,-0.306023,0.5180,0.2780,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"
+
+
+",1432,-0.434382,0.4975,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"  
+",2355,-0.078960,0.4635,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,+.,50020,-0.311456,-0.4615,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, plus,5636,0.146349,-0.4611,-0.1028,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,";
+",280,0.160329,0.4552,-0.0575,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"...
+
+",2195,-0.352490,-0.4543,-0.5343,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,·,14260,-1.440633,-0.4535,0.4437,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,"..
+",35047,0.292728,0.4512,2.3177,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital, to,311,0.725350,-0.4336,0.1602,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital,7,22,-0.537043,-0.4294,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,".
+",627,-0.018468,1.6100,-0.2264,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,".
+
+",382,0.766411,1.3309,1.3530,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,-,12,-1.424493,-1.3029,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, is,374,-0.989134,-1.2349,-2.2166,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, ,4194,-1.280803,-1.1342,1.1951,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, but,719,-1.568016,-1.0956,-1.9355,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, +,489,-0.608605,-1.0392,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard," +
+",3694,0.015695,-0.9974,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,";
+
+",401,-0.387869,0.9869,0.0562,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"
+
+",271,1.086484,0.9852,-0.0775,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,+,10,-0.410984,-0.9590,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"?
+
+",24688,-0.310013,-0.9534,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"?
+",5380,-0.391847,-0.9489,-2.4423,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,?,30,-0.495764,-0.9383,-1.5922,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"?
+",18072,0.055919,-0.9075,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, (,320,-0.739558,-0.8920,-1.7755,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,...,1131,0.021623,-0.8706,-1.4273,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,/,14,0.418289,-0.8659,-0.5040,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"?
+
+",1980,-0.285523,-0.8547,-2.1829,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, or,477,-0.443269,-0.8530,-2.0076,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, The,578,0.038748,0.8230,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,".
+
+
+
+",2055,0.340304,0.8051,1.7822,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, –,1389,-0.638455,-0.7871,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard," 
+
+",4815,0.183524,0.7698,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, -,482,-0.397814,-0.7611,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,;.,79798,0.527652,0.7483,0.3727,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,....,1975,-0.361994,-0.7452,-1.0128,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, was,574,-0.356640,-0.6704,-1.5565,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, Period,26572,-0.093888,0.6701,0.6040,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard," =
+
+",80583,0.009070,0.6506,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,",",11,0.372617,-0.6503,-0.9113,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, �,1717,-1.140597,-0.6011,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard," -
+",18722,-0.158257,-0.5789,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"..
+
+",15882,-0.077594,0.5713,2.3153,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, and,323,0.427608,-0.5495,-0.2706,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,?,949,0.318760,-0.5401,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,".,
+",39188,0.491883,0.5268,1.0985,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, I,358,0.379560,0.5229,0.3196,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,",
+
+",3638,0.133649,0.5185,0.2297,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,".;
+",38503,-0.306023,0.5180,0.2605,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"
+
+
+",1432,-0.434382,0.4975,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"  
+",2355,-0.078960,0.4635,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,+.,50020,-0.311456,-0.4615,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, plus,5636,0.146349,-0.4611,-0.2622,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,";
+",280,0.160329,0.4552,-0.9416,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"...
+
+",2195,-0.352490,-0.4543,0.0608,format_bound
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,·,14260,-1.440633,-0.4535,0.4186,inverted
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,"..
+",35047,0.292728,0.4512,2.5190,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard, to,311,0.725350,-0.4336,-0.1313,consistent
+meta-llama/Llama-3.1-8B-Instruct,arithmetic,capital_hard,7,22,-0.537043,-0.4294,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"?
+
+",1980,-0.479468,-3.3672,-0.8770,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"?
+",5380,-0.423982,-3.3630,-1.0047,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,?,30,-0.462146,-2.5356,-1.0012,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"..
+",35047,0.434648,2.2364,0.4527,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"..
+
+",15882,0.311932,2.1919,0.6080,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,",.",17974,0.448726,2.1345,0.2662,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, was,574,-0.352016,-2.1049,-0.6777,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,.,13,0.457505,2.0308,0.0130,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,\,59,0.243050,1.9905,-0.1592,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, has,706,-0.296662,-1.8375,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".
+
+
+",4286,0.019489,1.8291,0.4065,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, or,477,-0.353308,-1.7734,-0.7669,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".
+
+
+
+",2055,0.091934,1.7601,0.8636,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, is,374,-0.375200,-1.6823,-1.2485,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,'s,596,-0.433741,-1.6316,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"
+",198,-0.316390,-1.5904,0.3339,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,..,497,0.233666,1.5381,-0.3980,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".,",2637,0.338360,1.4942,-0.0890,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".
+",627,-0.696557,-1.4838,1.6967,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".
+
+",6905,0.273243,1.3536,0.2465,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,...,1131,-0.231013,-1.3223,-0.8780,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, (,320,-0.044898,-1.2996,-0.9589,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"
+
+",271,-0.127948,-1.2507,0.9367,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, ,4194,0.516809,1.1626,-1.1359,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".
+
+",18304,0.323704,1.1009,0.2297,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, in,304,-0.414582,-1.0897,-0.0816,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,\.,19362,0.209641,1.0854,0.4314,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, period,4261,0.199122,1.0407,-0.2118,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, ______,33771,-0.284562,-1.0196,-0.0931,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, does,1587,-0.100104,-0.9962,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, with,449,0.509485,0.9920,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,.?,82508,-0.289320,-0.9359,-0.1862,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, not,539,-0.127895,-0.8955,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,....,1975,-0.182868,-0.8729,-0.7592,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".,
+",39188,-0.014173,0.8717,0.4903,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, but,719,-0.183872,-0.8219,-1.1009,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, the,279,-0.064402,-0.7810,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,’s,753,-0.064608,-0.7779,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, and,323,0.422075,0.7734,-0.5452,inverted
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,......,29249,0.071971,-0.7341,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, ,220,-0.085268,-0.7315,-0.3735,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, no,912,-0.073028,-0.6938,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"...
+",9522,-0.118838,-0.6823,-0.3993,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, doesn,3250,-0.027230,-0.6659,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,".
+
+",382,-0.261541,0.6656,1.3878,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, dot,13046,0.204847,0.6056,-0.0446,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,.......,49711,-0.127650,-0.6027,0.0000,format_bound
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic, Period,26572,0.215350,0.6016,0.6935,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,.....,18575,-0.168865,-0.5962,-0.2762,consistent
+meta-llama/Llama-3.1-8B-Instruct,capital,arithmetic,"...
+
+",2195,-0.216414,-0.5716,-0.4245,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,   ,1028,1.498182,1.0251,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,    ,1123,0.221548,0.7952,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,​,29703,1.050485,0.7526,0.3663,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,-,29501,-0.124830,-0.7459,0.1442,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,2,29518,-1.580082,-0.7006,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,..,1336,-0.082183,0.6671,1.8682,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,4,29549,-1.249307,-0.6358,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,               ,1127,0.116154,0.6351,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,period,3984,-0.122926,-0.6162,0.7875,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,     ,1196,-0.069612,0.6119,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,-,1155,-0.330972,-0.5948,1.3475,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,........,11290,0.269915,0.5929,1.5067,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,.,29491,0.041806,0.5857,-0.1971,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,  ,3055,-0.603215,0.5781,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,................,22975,0.272394,0.5683,1.4550,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,3,29538,-1.419229,-0.5294,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,.....,25462,-0.178249,0.5123,1.8535,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,(,1093,-0.788262,-0.4898,-0.7509,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,8,29551,-1.409198,-0.4868,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,/,29516,0.153600,-0.4662,-0.0903,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,        ,3368,0.687933,0.4559,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,This,1619,0.585509,0.4542,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,……,23685,0.162385,0.4511,1.0164,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,September,4842,-0.663127,-0.4497,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,/,1500,0.167269,-0.4476,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,….,21309,0.054384,0.4462,1.9982,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,1,29508,-1.324643,-0.4448,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,.:,13581,-0.115045,0.4443,1.1273,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital, ,1027,0.160302,0.4380,0.1155,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,•,4468,0.202148,0.4150,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,.,1610,-0.164632,0.4005,1.2506,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,.),3742,-0.568484,-0.3958,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,",",29493,-1.013999,-0.3871,-0.4241,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,9,29542,-0.865372,-0.3850,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,6,29552,-0.885018,-0.3833,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,._,2341,-0.167300,0.3783,1.7195,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,\(,19591,0.461752,0.3692,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,".,",2831,0.138489,0.3670,1.6496,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,years,2035,0.238707,-0.3639,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,and,1072,0.568395,-0.3588,1.8223,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,",.",28376,0.344802,0.3526,1.1909,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,5,29550,-0.921895,-0.3521,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,is,1117,0.266299,-0.3489,0.4050,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,0,29502,-1.140772,-0.3482,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,Period,25360,0.210896,0.3470,-0.0567,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,or,1210,0.093314,-0.3232,-1.0596,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,A,1098,0.417165,0.3200,-0.1638,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,+,1416,-0.168097,-0.3195,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,.(,21825,0.062620,0.3165,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital,?,29572,-0.521950,-0.3157,-1.6547,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,   ,1028,1.498182,1.0251,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,    ,1123,0.221548,0.7952,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,​,29703,1.050485,0.7526,0.0214,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,-,29501,-0.124830,-0.7459,-0.1805,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,2,29518,-1.580082,-0.7006,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,..,1336,-0.082183,0.6671,0.4069,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,4,29549,-1.249307,-0.6358,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,               ,1127,0.116154,0.6351,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,period,3984,-0.122926,-0.6162,-0.3971,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,     ,1196,-0.069612,0.6119,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,-,1155,-0.330972,-0.5948,-0.2663,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,........,11290,0.269915,0.5929,-0.6523,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,.,29491,0.041806,0.5857,0.1007,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,  ,3055,-0.603215,0.5781,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,................,22975,0.272394,0.5683,-0.1803,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,3,29538,-1.419229,-0.5294,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,.....,25462,-0.178249,0.5123,-0.4760,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,(,1093,-0.788262,-0.4898,-0.7529,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,8,29551,-1.409198,-0.4868,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,/,29516,0.153600,-0.4662,-0.0091,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,        ,3368,0.687933,0.4559,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,This,1619,0.585509,0.4542,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,……,23685,0.162385,0.4511,-0.7076,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,September,4842,-0.663127,-0.4497,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,/,1500,0.167269,-0.4476,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,….,21309,0.054384,0.4462,-0.7170,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,1,29508,-1.324643,-0.4448,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,.:,13581,-0.115045,0.4443,0.5618,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard, ,1027,0.160302,0.4380,-0.1121,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,•,4468,0.202148,0.4150,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,.,1610,-0.164632,0.4005,0.0252,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,.),3742,-0.568484,-0.3958,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,",",29493,-1.013999,-0.3871,0.2648,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,9,29542,-0.865372,-0.3850,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,6,29552,-0.885018,-0.3833,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,._,2341,-0.167300,0.3783,1.0027,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,\(,19591,0.461752,0.3692,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,".,",2831,0.138489,0.3670,0.6914,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,years,2035,0.238707,-0.3639,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,and,1072,0.568395,-0.3588,1.0753,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,",.",28376,0.344802,0.3526,1.1419,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,5,29550,-0.921895,-0.3521,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,is,1117,0.266299,-0.3489,-0.2421,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,0,29502,-1.140772,-0.3482,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,Period,25360,0.210896,0.3470,-0.5405,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,or,1210,0.093314,-0.3232,-1.1156,consistent
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,A,1098,0.417165,0.3200,-0.1313,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,+,1416,-0.168097,-0.3195,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,.(,21825,0.062620,0.3165,-0.1313,inverted
+mistralai/Mistral-7B-Instruct-v0.3,arithmetic,capital_hard,?,29572,-0.521950,-0.3157,-1.2367,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,….,21309,0.160113,1.9254,0.4685,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,..,1336,0.370795,1.7889,0.4379,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,and,1072,1.191723,1.7629,-0.3531,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,.....,25462,0.174628,1.7555,0.3782,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,....,4174,-0.089203,1.6939,0.1504,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,?,29572,-1.135114,-1.6293,-0.3033,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,._,2341,0.138386,1.6283,0.2888,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,_.,3537,0.381382,1.5937,0.0923,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,".,",2831,0.175555,1.5395,0.3007,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,—,29589,0.197832,1.4817,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,;,29513,0.321519,1.4729,-0.0795,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,........,11290,0.084384,1.4198,0.4952,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,,29473,0.369582,1.3943,-0.1306,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,................,22975,0.151229,1.3615,0.4979,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,–,1532,0.538356,1.3386,-0.1318,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,-,1155,0.315246,1.3072,-0.6355,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,_,1351,0.658568,1.2871,-0.0557,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,--,1144,-0.112107,1.2750,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,.,1610,0.046128,1.2702,0.3209,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,",.",28376,0.310587,1.2443,0.2672,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,--,2707,0.170649,1.1736,-0.2522,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,_,29498,0.214894,1.1686,-0.3564,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,—,1808,0.256746,1.1399,-0.0802,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,.\,6691,0.561682,1.1224,0.2168,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,"...,",26040,0.273745,1.0909,-0.0376,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,…,29646,-0.228035,1.0658,0.0260,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,.:,13581,0.446275,1.0625,0.4601,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,____,4758,-0.012109,1.0189,0.1401,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,in,1065,-0.914879,-1.0017,-0.0686,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,...,1869,-0.269506,0.9958,0.0708,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,……,23685,-0.167729,0.9956,0.4686,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,or,1210,-0.749680,-0.9924,-0.3346,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,..,8840,-0.254840,0.9556,0.1943,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,which,1458,1.101964,0.9420,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,________,9088,0.097175,0.9252,0.2119,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,…,8908,-0.055217,0.8468,0.0526,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,period,3984,0.031177,0.8008,-0.6217,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,of,1070,-0.382576,-0.7616,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,!,29576,-0.546174,-0.7604,0.0816,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,instead,4287,-0.275460,-0.7535,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,.;,20130,0.205884,0.7229,0.2882,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,...,4618,-0.225830,0.7031,-0.0869,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,with,1163,0.386796,0.6900,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,(,1093,-0.253442,-0.6896,-0.4766,consistent
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,__,1628,-0.437455,0.6761,-0.0270,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,followed,5729,0.395365,0.5418,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,to,1066,0.106319,0.5217,0.0558,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,not,1227,-0.415117,-0.4966,0.0000,format_bound
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,"
+",781,-0.507539,-0.4884,0.3065,inverted
+mistralai/Mistral-7B-Instruct-v0.3,capital,arithmetic,".""",1379,0.705674,0.4670,0.2992,consistent

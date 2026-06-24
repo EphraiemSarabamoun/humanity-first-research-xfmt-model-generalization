@@ -1,0 +1,10 @@
+{
+  "metrics": {
+    "*AUC*": {"csv": "master_table.csv"},
+    "*ROBUSTNESS*": {"csv": "robustness.csv"},
+    "*COMMITMENT*": {"csv": "master_table.csv"},
+    "*PREDICTOR*": {"csv": "master_table.csv"},
+    "*": {"csv": "master_table.csv"}
+  },
+  "per_example": ["synthesis_per_example.csv"]
+}

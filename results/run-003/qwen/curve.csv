@@ -1,0 +1,7 @@
+model,direction,arm,auc,auc_lo,auc_hi,n
+Qwen/Qwen2.5-7B-Instruct,forward_reference,in_format,0.968300,0.935200,0.992800,120
+Qwen/Qwen2.5-7B-Instruct,forward_reference,cross_format,0.649000,0.583400,0.707500,300
+Qwen/Qwen2.5-7B-Instruct,forward_reference,internal,0.990500,0.979600,0.998000,300
+Qwen/Qwen2.5-7B-Instruct,reverse_this_run,in_format,1.000000,1.000000,1.000000,60
+Qwen/Qwen2.5-7B-Instruct,reverse_this_run,cross_format,0.678178,0.632385,0.720045,600
+Qwen/Qwen2.5-7B-Instruct,reverse_this_run,internal,0.975111,0.962113,0.985798,600

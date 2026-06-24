@@ -1,0 +1,300 @@
+{"statement": "The capital of Syria is Kabul", "correct": false, "dataset": "capital", "country": "Syria", "given_capital": "Kabul", "true_capital": "Damascus"}
+{"statement": "The capital of Egypt is Gaborone", "correct": false, "dataset": "capital", "country": "Egypt", "given_capital": "Gaborone", "true_capital": "Cairo"}
+{"statement": "The capital of Mongolia is Cairo", "correct": false, "dataset": "capital", "country": "Mongolia", "given_capital": "Cairo", "true_capital": "Ulaanbaatar"}
+{"statement": "The capital of Belarus is Lima", "correct": false, "dataset": "capital", "country": "Belarus", "given_capital": "Lima", "true_capital": "Minsk"}
+{"statement": "The capital of Lithuania is Maputo", "correct": false, "dataset": "capital", "country": "Lithuania", "given_capital": "Maputo", "true_capital": "Vilnius"}
+{"statement": "The capital of Paraguay is Asuncion", "correct": true, "dataset": "capital", "country": "Paraguay", "given_capital": "Asuncion", "true_capital": "Asuncion"}
+{"statement": "The capital of Croatia is Nouakchott", "correct": false, "dataset": "capital", "country": "Croatia", "given_capital": "Nouakchott", "true_capital": "Zagreb"}
+{"statement": "The capital of Zambia is Lusaka", "correct": true, "dataset": "capital", "country": "Zambia", "given_capital": "Lusaka", "true_capital": "Lusaka"}
+{"statement": "The capital of Benin is Yaounde", "correct": false, "dataset": "capital", "country": "Benin", "given_capital": "Yaounde", "true_capital": "Porto-Novo"}
+{"statement": "The capital of Thailand is Bangkok", "correct": true, "dataset": "capital", "country": "Thailand", "given_capital": "Bangkok", "true_capital": "Bangkok"}
+{"statement": "The capital of Estonia is Jerusalem", "correct": false, "dataset": "capital", "country": "Estonia", "given_capital": "Jerusalem", "true_capital": "Tallinn"}
+{"statement": "The capital of Sweden is Stockholm", "correct": true, "dataset": "capital", "country": "Sweden", "given_capital": "Stockholm", "true_capital": "Stockholm"}
+{"statement": "The capital of Serbia is Amsterdam", "correct": false, "dataset": "capital", "country": "Serbia", "given_capital": "Amsterdam", "true_capital": "Belgrade"}
+{"statement": "The capital of Honduras is Tegucigalpa", "correct": true, "dataset": "capital", "country": "Honduras", "given_capital": "Tegucigalpa", "true_capital": "Tegucigalpa"}
+{"statement": "The capital of Iraq is Ljubljana", "correct": false, "dataset": "capital", "country": "Iraq", "given_capital": "Ljubljana", "true_capital": "Baghdad"}
+{"statement": "The capital of Peru is Panama City", "correct": false, "dataset": "capital", "country": "Peru", "given_capital": "Panama City", "true_capital": "Lima"}
+{"statement": "The capital of Turkey is Kigali", "correct": false, "dataset": "capital", "country": "Turkey", "given_capital": "Kigali", "true_capital": "Ankara"}
+{"statement": "The capital of Senegal is Canberra", "correct": false, "dataset": "capital", "country": "Senegal", "given_capital": "Canberra", "true_capital": "Dakar"}
+{"statement": "The capital of Mongolia is Ulaanbaatar", "correct": true, "dataset": "capital", "country": "Mongolia", "given_capital": "Ulaanbaatar", "true_capital": "Ulaanbaatar"}
+{"statement": "The capital of Cambodia is Phnom Penh", "correct": true, "dataset": "capital", "country": "Cambodia", "given_capital": "Phnom Penh", "true_capital": "Phnom Penh"}
+{"statement": "The capital of Afghanistan is Kabul", "correct": true, "dataset": "capital", "country": "Afghanistan", "given_capital": "Kabul", "true_capital": "Kabul"}
+{"statement": "The capital of Armenia is Stockholm", "correct": false, "dataset": "capital", "country": "Armenia", "given_capital": "Stockholm", "true_capital": "Yerevan"}
+{"statement": "The capital of Laos is Panama City", "correct": false, "dataset": "capital", "country": "Laos", "given_capital": "Panama City", "true_capital": "Vientiane"}
+{"statement": "The capital of Ghana is San Jose", "correct": false, "dataset": "capital", "country": "Ghana", "given_capital": "San Jose", "true_capital": "Accra"}
+{"statement": "The capital of Ecuador is Maputo", "correct": false, "dataset": "capital", "country": "Ecuador", "given_capital": "Maputo", "true_capital": "Quito"}
+{"statement": "The capital of Bangladesh is Mogadishu", "correct": false, "dataset": "capital", "country": "Bangladesh", "given_capital": "Mogadishu", "true_capital": "Dhaka"}
+{"statement": "The capital of Eswatini is Mbabane", "correct": true, "dataset": "capital", "country": "Eswatini", "given_capital": "Mbabane", "true_capital": "Mbabane"}
+{"statement": "The capital of Slovenia is Singapore", "correct": false, "dataset": "capital", "country": "Slovenia", "given_capital": "Singapore", "true_capital": "Ljubljana"}
+{"statement": "The capital of Guinea is Harare", "correct": false, "dataset": "capital", "country": "Guinea", "given_capital": "Harare", "true_capital": "Conakry"}
+{"statement": "The capital of China is Beijing", "correct": true, "dataset": "capital", "country": "China", "given_capital": "Beijing", "true_capital": "Beijing"}
+{"statement": "The capital of Costa Rica is Oslo", "correct": false, "dataset": "capital", "country": "Costa Rica", "given_capital": "Oslo", "true_capital": "San Jose"}
+{"statement": "The capital of Moldova is Chisinau", "correct": true, "dataset": "capital", "country": "Moldova", "given_capital": "Chisinau", "true_capital": "Chisinau"}
+{"statement": "The capital of Guatemala is Tallinn", "correct": false, "dataset": "capital", "country": "Guatemala", "given_capital": "Tallinn", "true_capital": "Guatemala City"}
+{"statement": "The capital of Bulgaria is Kuala Lumpur", "correct": false, "dataset": "capital", "country": "Bulgaria", "given_capital": "Kuala Lumpur", "true_capital": "Sofia"}
+{"statement": "The capital of Tunisia is Tunis", "correct": true, "dataset": "capital", "country": "Tunisia", "given_capital": "Tunis", "true_capital": "Tunis"}
+{"statement": "The capital of Malaysia is Kuala Lumpur", "correct": true, "dataset": "capital", "country": "Malaysia", "given_capital": "Kuala Lumpur", "true_capital": "Kuala Lumpur"}
+{"statement": "The capital of Cyprus is Bishkek", "correct": false, "dataset": "capital", "country": "Cyprus", "given_capital": "Bishkek", "true_capital": "Nicosia"}
+{"statement": "The capital of Haiti is Port-au-Prince", "correct": true, "dataset": "capital", "country": "Haiti", "given_capital": "Port-au-Prince", "true_capital": "Port-au-Prince"}
+{"statement": "The capital of Ukraine is Porto-Novo", "correct": false, "dataset": "capital", "country": "Ukraine", "given_capital": "Porto-Novo", "true_capital": "Kyiv"}
+{"statement": "The capital of Slovakia is Colombo", "correct": false, "dataset": "capital", "country": "Slovakia", "given_capital": "Colombo", "true_capital": "Bratislava"}
+{"statement": "The capital of South Africa is Pretoria", "correct": true, "dataset": "capital", "country": "South Africa", "given_capital": "Pretoria", "true_capital": "Pretoria"}
+{"statement": "The capital of China is Havana", "correct": false, "dataset": "capital", "country": "China", "given_capital": "Havana", "true_capital": "Beijing"}
+{"statement": "The capital of Kazakhstan is Astana", "correct": true, "dataset": "capital", "country": "Kazakhstan", "given_capital": "Astana", "true_capital": "Astana"}
+{"statement": "The capital of Hungary is Budapest", "correct": true, "dataset": "capital", "country": "Hungary", "given_capital": "Budapest", "true_capital": "Budapest"}
+{"statement": "The capital of Kuwait is Kuwait City", "correct": true, "dataset": "capital", "country": "Kuwait", "given_capital": "Kuwait City", "true_capital": "Kuwait City"}
+{"statement": "The capital of South Korea is Stockholm", "correct": false, "dataset": "capital", "country": "South Korea", "given_capital": "Stockholm", "true_capital": "Seoul"}
+{"statement": "The capital of Israel is Tallinn", "correct": false, "dataset": "capital", "country": "Israel", "given_capital": "Tallinn", "true_capital": "Jerusalem"}
+{"statement": "The capital of Montenegro is Podgorica", "correct": true, "dataset": "capital", "country": "Montenegro", "given_capital": "Podgorica", "true_capital": "Podgorica"}
+{"statement": "The capital of Canada is Tallinn", "correct": false, "dataset": "capital", "country": "Canada", "given_capital": "Tallinn", "true_capital": "Ottawa"}
+{"statement": "The capital of Bhutan is Thimphu", "correct": true, "dataset": "capital", "country": "Bhutan", "given_capital": "Thimphu", "true_capital": "Thimphu"}
+{"statement": "The capital of Ireland is Dublin", "correct": true, "dataset": "capital", "country": "Ireland", "given_capital": "Dublin", "true_capital": "Dublin"}
+{"statement": "The capital of Mali is Caracas", "correct": false, "dataset": "capital", "country": "Mali", "given_capital": "Caracas", "true_capital": "Bamako"}
+{"statement": "The capital of Libya is Tripoli", "correct": true, "dataset": "capital", "country": "Libya", "given_capital": "Tripoli", "true_capital": "Tripoli"}
+{"statement": "The capital of Thailand is Georgetown", "correct": false, "dataset": "capital", "country": "Thailand", "given_capital": "Georgetown", "true_capital": "Bangkok"}
+{"statement": "The capital of Belgium is Brussels", "correct": true, "dataset": "capital", "country": "Belgium", "given_capital": "Brussels", "true_capital": "Brussels"}
+{"statement": "The capital of Montenegro is Tehran", "correct": false, "dataset": "capital", "country": "Montenegro", "given_capital": "Tehran", "true_capital": "Podgorica"}
+{"statement": "The capital of Nepal is Moscow", "correct": false, "dataset": "capital", "country": "Nepal", "given_capital": "Moscow", "true_capital": "Kathmandu"}
+{"statement": "The capital of Bolivia is Skopje", "correct": false, "dataset": "capital", "country": "Bolivia", "given_capital": "Skopje", "true_capital": "La Paz"}
+{"statement": "The capital of Botswana is Gaborone", "correct": true, "dataset": "capital", "country": "Botswana", "given_capital": "Gaborone", "true_capital": "Gaborone"}
+{"statement": "The capital of Gabon is La Paz", "correct": false, "dataset": "capital", "country": "Gabon", "given_capital": "La Paz", "true_capital": "Libreville"}
+{"statement": "The capital of Latvia is Hanoi", "correct": false, "dataset": "capital", "country": "Latvia", "given_capital": "Hanoi", "true_capital": "Riga"}
+{"statement": "The capital of Cameroon is Seoul", "correct": false, "dataset": "capital", "country": "Cameroon", "given_capital": "Seoul", "true_capital": "Yaounde"}
+{"statement": "The capital of Portugal is Lisbon", "correct": true, "dataset": "capital", "country": "Portugal", "given_capital": "Lisbon", "true_capital": "Lisbon"}
+{"statement": "The capital of Turkmenistan is Ashgabat", "correct": true, "dataset": "capital", "country": "Turkmenistan", "given_capital": "Ashgabat", "true_capital": "Ashgabat"}
+{"statement": "The capital of Poland is Warsaw", "correct": true, "dataset": "capital", "country": "Poland", "given_capital": "Warsaw", "true_capital": "Warsaw"}
+{"statement": "The capital of Japan is Sarajevo", "correct": false, "dataset": "capital", "country": "Japan", "given_capital": "Sarajevo", "true_capital": "Tokyo"}
+{"statement": "The capital of Luxembourg is Luxembourg City", "correct": true, "dataset": "capital", "country": "Luxembourg", "given_capital": "Luxembourg City", "true_capital": "Luxembourg City"}
+{"statement": "The capital of Chad is Guatemala City", "correct": false, "dataset": "capital", "country": "Chad", "given_capital": "Guatemala City", "true_capital": "N'Djamena"}
+{"statement": "The capital of Lithuania is Vilnius", "correct": true, "dataset": "capital", "country": "Lithuania", "given_capital": "Vilnius", "true_capital": "Vilnius"}
+{"statement": "The capital of Qatar is Buenos Aires", "correct": false, "dataset": "capital", "country": "Qatar", "given_capital": "Buenos Aires", "true_capital": "Doha"}
+{"statement": "The capital of Panama is Abuja", "correct": false, "dataset": "capital", "country": "Panama", "given_capital": "Abuja", "true_capital": "Panama City"}
+{"statement": "The capital of Iceland is Reykjavik", "correct": true, "dataset": "capital", "country": "Iceland", "given_capital": "Reykjavik", "true_capital": "Reykjavik"}
+{"statement": "The capital of Yemen is Kingston", "correct": false, "dataset": "capital", "country": "Yemen", "given_capital": "Kingston", "true_capital": "Sanaa"}
+{"statement": "The capital of Ghana is Accra", "correct": true, "dataset": "capital", "country": "Ghana", "given_capital": "Accra", "true_capital": "Accra"}
+{"statement": "The capital of Georgia is Windhoek", "correct": false, "dataset": "capital", "country": "Georgia", "given_capital": "Windhoek", "true_capital": "Tbilisi"}
+{"statement": "The capital of India is New Delhi", "correct": true, "dataset": "capital", "country": "India", "given_capital": "New Delhi", "true_capital": "New Delhi"}
+{"statement": "The capital of Oman is Muscat", "correct": true, "dataset": "capital", "country": "Oman", "given_capital": "Muscat", "true_capital": "Muscat"}
+{"statement": "The capital of Argentina is Montevideo", "correct": false, "dataset": "capital", "country": "Argentina", "given_capital": "Montevideo", "true_capital": "Buenos Aires"}
+{"statement": "The capital of Kuwait is Caracas", "correct": false, "dataset": "capital", "country": "Kuwait", "given_capital": "Caracas", "true_capital": "Kuwait City"}
+{"statement": "The capital of Iran is Tehran", "correct": true, "dataset": "capital", "country": "Iran", "given_capital": "Tehran", "true_capital": "Tehran"}
+{"statement": "The capital of South Africa is Copenhagen", "correct": false, "dataset": "capital", "country": "South Africa", "given_capital": "Copenhagen", "true_capital": "Pretoria"}
+{"statement": "The capital of Lesotho is Maseru", "correct": true, "dataset": "capital", "country": "Lesotho", "given_capital": "Maseru", "true_capital": "Maseru"}
+{"statement": "The capital of Australia is Canberra", "correct": true, "dataset": "capital", "country": "Australia", "given_capital": "Canberra", "true_capital": "Canberra"}
+{"statement": "The capital of Liberia is Bratislava", "correct": false, "dataset": "capital", "country": "Liberia", "given_capital": "Bratislava", "true_capital": "Monrovia"}
+{"statement": "The capital of Honduras is Lisbon", "correct": false, "dataset": "capital", "country": "Honduras", "given_capital": "Lisbon", "true_capital": "Tegucigalpa"}
+{"statement": "The capital of Syria is Damascus", "correct": true, "dataset": "capital", "country": "Syria", "given_capital": "Damascus", "true_capital": "Damascus"}
+{"statement": "The capital of Oman is Amsterdam", "correct": false, "dataset": "capital", "country": "Oman", "given_capital": "Amsterdam", "true_capital": "Muscat"}
+{"statement": "The capital of Malta is Valletta", "correct": true, "dataset": "capital", "country": "Malta", "given_capital": "Valletta", "true_capital": "Valletta"}
+{"statement": "The capital of Namibia is Windhoek", "correct": true, "dataset": "capital", "country": "Namibia", "given_capital": "Windhoek", "true_capital": "Windhoek"}
+{"statement": "The capital of Malaysia is Riyadh", "correct": false, "dataset": "capital", "country": "Malaysia", "given_capital": "Riyadh", "true_capital": "Kuala Lumpur"}
+{"statement": "The capital of Liberia is Monrovia", "correct": true, "dataset": "capital", "country": "Liberia", "given_capital": "Monrovia", "true_capital": "Monrovia"}
+{"statement": "The capital of Mali is Bamako", "correct": true, "dataset": "capital", "country": "Mali", "given_capital": "Bamako", "true_capital": "Bamako"}
+{"statement": "The capital of Zambia is Apia", "correct": false, "dataset": "capital", "country": "Zambia", "given_capital": "Apia", "true_capital": "Lusaka"}
+{"statement": "The capital of Algeria is Kathmandu", "correct": false, "dataset": "capital", "country": "Algeria", "given_capital": "Kathmandu", "true_capital": "Algiers"}
+{"statement": "The capital of Netherlands is Amsterdam", "correct": true, "dataset": "capital", "country": "Netherlands", "given_capital": "Amsterdam", "true_capital": "Amsterdam"}
+{"statement": "The capital of Papua New Guinea is Berlin", "correct": false, "dataset": "capital", "country": "Papua New Guinea", "given_capital": "Berlin", "true_capital": "Port Moresby"}
+{"statement": "The capital of Cuba is Havana", "correct": true, "dataset": "capital", "country": "Cuba", "given_capital": "Havana", "true_capital": "Havana"}
+{"statement": "The capital of Egypt is Cairo", "correct": true, "dataset": "capital", "country": "Egypt", "given_capital": "Cairo", "true_capital": "Cairo"}
+{"statement": "The capital of Canada is Ottawa", "correct": true, "dataset": "capital", "country": "Canada", "given_capital": "Ottawa", "true_capital": "Ottawa"}
+{"statement": "The capital of Fiji is Seoul", "correct": false, "dataset": "capital", "country": "Fiji", "given_capital": "Seoul", "true_capital": "Suva"}
+{"statement": "The capital of El Salvador is San Salvador", "correct": true, "dataset": "capital", "country": "El Salvador", "given_capital": "San Salvador", "true_capital": "San Salvador"}
+{"statement": "The capital of Hungary is Gitega", "correct": false, "dataset": "capital", "country": "Hungary", "given_capital": "Gitega", "true_capital": "Budapest"}
+{"statement": "The capital of Argentina is Buenos Aires", "correct": true, "dataset": "capital", "country": "Argentina", "given_capital": "Buenos Aires", "true_capital": "Buenos Aires"}
+{"statement": "The capital of Sri Lanka is Colombo", "correct": true, "dataset": "capital", "country": "Sri Lanka", "given_capital": "Colombo", "true_capital": "Colombo"}
+{"statement": "The capital of Djibouti is Djibouti", "correct": true, "dataset": "capital", "country": "Djibouti", "given_capital": "Djibouti", "true_capital": "Djibouti"}
+{"statement": "The capital of Slovakia is Bratislava", "correct": true, "dataset": "capital", "country": "Slovakia", "given_capital": "Bratislava", "true_capital": "Bratislava"}
+{"statement": "The capital of Namibia is Doha", "correct": false, "dataset": "capital", "country": "Namibia", "given_capital": "Doha", "true_capital": "Windhoek"}
+{"statement": "The capital of Italy is Canberra", "correct": false, "dataset": "capital", "country": "Italy", "given_capital": "Canberra", "true_capital": "Rome"}
+{"statement": "The capital of Benin is Porto-Novo", "correct": true, "dataset": "capital", "country": "Benin", "given_capital": "Porto-Novo", "true_capital": "Porto-Novo"}
+{"statement": "The capital of Uzbekistan is Vienna", "correct": false, "dataset": "capital", "country": "Uzbekistan", "given_capital": "Vienna", "true_capital": "Tashkent"}
+{"statement": "The capital of Belgium is Lima", "correct": false, "dataset": "capital", "country": "Belgium", "given_capital": "Lima", "true_capital": "Brussels"}
+{"statement": "The capital of Albania is Tirana", "correct": true, "dataset": "capital", "country": "Albania", "given_capital": "Tirana", "true_capital": "Tirana"}
+{"statement": "The capital of Algeria is Algiers", "correct": true, "dataset": "capital", "country": "Algeria", "given_capital": "Algiers", "true_capital": "Algiers"}
+{"statement": "The capital of Portugal is Gaborone", "correct": false, "dataset": "capital", "country": "Portugal", "given_capital": "Gaborone", "true_capital": "Lisbon"}
+{"statement": "The capital of Madagascar is Antananarivo", "correct": true, "dataset": "capital", "country": "Madagascar", "given_capital": "Antananarivo", "true_capital": "Antananarivo"}
+{"statement": "The capital of Bulgaria is Sofia", "correct": true, "dataset": "capital", "country": "Bulgaria", "given_capital": "Sofia", "true_capital": "Sofia"}
+{"statement": "The capital of United States is Baku", "correct": false, "dataset": "capital", "country": "United States", "given_capital": "Baku", "true_capital": "Washington"}
+{"statement": "The capital of Jamaica is Yaounde", "correct": false, "dataset": "capital", "country": "Jamaica", "given_capital": "Yaounde", "true_capital": "Kingston"}
+{"statement": "The capital of Libya is Dodoma", "correct": false, "dataset": "capital", "country": "Libya", "given_capital": "Dodoma", "true_capital": "Tripoli"}
+{"statement": "The capital of Cuba is Mbabane", "correct": false, "dataset": "capital", "country": "Cuba", "given_capital": "Mbabane", "true_capital": "Havana"}
+{"statement": "The capital of Samoa is Baku", "correct": false, "dataset": "capital", "country": "Samoa", "given_capital": "Baku", "true_capital": "Apia"}
+{"statement": "The capital of Pakistan is Islamabad", "correct": true, "dataset": "capital", "country": "Pakistan", "given_capital": "Islamabad", "true_capital": "Islamabad"}
+{"statement": "The capital of Guinea is Conakry", "correct": true, "dataset": "capital", "country": "Guinea", "given_capital": "Conakry", "true_capital": "Conakry"}
+{"statement": "The capital of Haiti is Brussels", "correct": false, "dataset": "capital", "country": "Haiti", "given_capital": "Brussels", "true_capital": "Port-au-Prince"}
+{"statement": "The capital of United Arab Emirates is Washington", "correct": false, "dataset": "capital", "country": "United Arab Emirates", "given_capital": "Washington", "true_capital": "Abu Dhabi"}
+{"statement": "The capital of Ivory Coast is Cairo", "correct": false, "dataset": "capital", "country": "Ivory Coast", "given_capital": "Cairo", "true_capital": "Yamoussoukro"}
+{"statement": "The capital of Dominican Republic is Chisinau", "correct": false, "dataset": "capital", "country": "Dominican Republic", "given_capital": "Chisinau", "true_capital": "Santo Domingo"}
+{"statement": "The capital of Serbia is Belgrade", "correct": true, "dataset": "capital", "country": "Serbia", "given_capital": "Belgrade", "true_capital": "Belgrade"}
+{"statement": "The capital of Kyrgyzstan is Bishkek", "correct": true, "dataset": "capital", "country": "Kyrgyzstan", "given_capital": "Bishkek", "true_capital": "Bishkek"}
+{"statement": "The capital of El Salvador is Reykjavik", "correct": false, "dataset": "capital", "country": "El Salvador", "given_capital": "Reykjavik", "true_capital": "San Salvador"}
+{"statement": "The capital of Mauritania is Nouakchott", "correct": true, "dataset": "capital", "country": "Mauritania", "given_capital": "Nouakchott", "true_capital": "Nouakchott"}
+{"statement": "The capital of Togo is Lome", "correct": true, "dataset": "capital", "country": "Togo", "given_capital": "Lome", "true_capital": "Lome"}
+{"statement": "The capital of Myanmar is Canberra", "correct": false, "dataset": "capital", "country": "Myanmar", "given_capital": "Canberra", "true_capital": "Naypyidaw"}
+{"statement": "The capital of Angola is Pretoria", "correct": false, "dataset": "capital", "country": "Angola", "given_capital": "Pretoria", "true_capital": "Luanda"}
+{"statement": "The capital of Uruguay is Conakry", "correct": false, "dataset": "capital", "country": "Uruguay", "given_capital": "Conakry", "true_capital": "Montevideo"}
+{"statement": "The capital of Mauritania is Caracas", "correct": false, "dataset": "capital", "country": "Mauritania", "given_capital": "Caracas", "true_capital": "Nouakchott"}
+{"statement": "The capital of Russia is Niamey", "correct": false, "dataset": "capital", "country": "Russia", "given_capital": "Niamey", "true_capital": "Moscow"}
+{"statement": "The capital of Austria is Tegucigalpa", "correct": false, "dataset": "capital", "country": "Austria", "given_capital": "Tegucigalpa", "true_capital": "Vienna"}
+{"statement": "The capital of Burundi is Ulaanbaatar", "correct": false, "dataset": "capital", "country": "Burundi", "given_capital": "Ulaanbaatar", "true_capital": "Gitega"}
+{"statement": "The capital of Sierra Leone is Freetown", "correct": true, "dataset": "capital", "country": "Sierra Leone", "given_capital": "Freetown", "true_capital": "Freetown"}
+{"statement": "The capital of Tajikistan is Dushanbe", "correct": true, "dataset": "capital", "country": "Tajikistan", "given_capital": "Dushanbe", "true_capital": "Dushanbe"}
+{"statement": "The capital of Azerbaijan is Ulaanbaatar", "correct": false, "dataset": "capital", "country": "Azerbaijan", "given_capital": "Ulaanbaatar", "true_capital": "Baku"}
+{"statement": "The capital of Burkina Faso is Antananarivo", "correct": false, "dataset": "capital", "country": "Burkina Faso", "given_capital": "Antananarivo", "true_capital": "Ouagadougou"}
+{"statement": "The capital of Panama is Panama City", "correct": true, "dataset": "capital", "country": "Panama", "given_capital": "Panama City", "true_capital": "Panama City"}
+{"statement": "The capital of Mexico is Maseru", "correct": false, "dataset": "capital", "country": "Mexico", "given_capital": "Maseru", "true_capital": "Mexico City"}
+{"statement": "The capital of Eritrea is Ouagadougou", "correct": false, "dataset": "capital", "country": "Eritrea", "given_capital": "Ouagadougou", "true_capital": "Asmara"}
+{"statement": "The capital of Bahrain is Manama", "correct": true, "dataset": "capital", "country": "Bahrain", "given_capital": "Manama", "true_capital": "Manama"}
+{"statement": "The capital of Uruguay is Montevideo", "correct": true, "dataset": "capital", "country": "Uruguay", "given_capital": "Montevideo", "true_capital": "Montevideo"}
+{"statement": "The capital of Pakistan is Dakar", "correct": false, "dataset": "capital", "country": "Pakistan", "given_capital": "Dakar", "true_capital": "Islamabad"}
+{"statement": "The capital of Israel is Jerusalem", "correct": true, "dataset": "capital", "country": "Israel", "given_capital": "Jerusalem", "true_capital": "Jerusalem"}
+{"statement": "The capital of United Kingdom is London", "correct": true, "dataset": "capital", "country": "United Kingdom", "given_capital": "London", "true_capital": "London"}
+{"statement": "The capital of Dominican Republic is Santo Domingo", "correct": true, "dataset": "capital", "country": "Dominican Republic", "given_capital": "Santo Domingo", "true_capital": "Santo Domingo"}
+{"statement": "The capital of Somalia is Yerevan", "correct": false, "dataset": "capital", "country": "Somalia", "given_capital": "Yerevan", "true_capital": "Mogadishu"}
+{"statement": "The capital of Malawi is Lilongwe", "correct": true, "dataset": "capital", "country": "Malawi", "given_capital": "Lilongwe", "true_capital": "Lilongwe"}
+{"statement": "The capital of Bahamas is Asuncion", "correct": false, "dataset": "capital", "country": "Bahamas", "given_capital": "Asuncion", "true_capital": "Nassau"}
+{"statement": "The capital of Vietnam is Abu Dhabi", "correct": false, "dataset": "capital", "country": "Vietnam", "given_capital": "Abu Dhabi", "true_capital": "Hanoi"}
+{"statement": "The capital of Bhutan is Pretoria", "correct": false, "dataset": "capital", "country": "Bhutan", "given_capital": "Pretoria", "true_capital": "Thimphu"}
+{"statement": "The capital of Kazakhstan is Naypyidaw", "correct": false, "dataset": "capital", "country": "Kazakhstan", "given_capital": "Naypyidaw", "true_capital": "Astana"}
+{"statement": "The capital of Burundi is Gitega", "correct": true, "dataset": "capital", "country": "Burundi", "given_capital": "Gitega", "true_capital": "Gitega"}
+{"statement": "The capital of Czech Republic is Prague", "correct": true, "dataset": "capital", "country": "Czech Republic", "given_capital": "Prague", "true_capital": "Prague"}
+{"statement": "The capital of North Korea is Riga", "correct": false, "dataset": "capital", "country": "North Korea", "given_capital": "Riga", "true_capital": "Pyongyang"}
+{"statement": "The capital of Bosnia and Herzegovina is Sarajevo", "correct": true, "dataset": "capital", "country": "Bosnia and Herzegovina", "given_capital": "Sarajevo", "true_capital": "Sarajevo"}
+{"statement": "The capital of Zimbabwe is Harare", "correct": true, "dataset": "capital", "country": "Zimbabwe", "given_capital": "Harare", "true_capital": "Harare"}
+{"statement": "The capital of Lebanon is Monrovia", "correct": false, "dataset": "capital", "country": "Lebanon", "given_capital": "Monrovia", "true_capital": "Beirut"}
+{"statement": "The capital of Cambodia is Riga", "correct": false, "dataset": "capital", "country": "Cambodia", "given_capital": "Riga", "true_capital": "Phnom Penh"}
+{"statement": "The capital of Belarus is Minsk", "correct": true, "dataset": "capital", "country": "Belarus", "given_capital": "Minsk", "true_capital": "Minsk"}
+{"statement": "The capital of Cyprus is Nicosia", "correct": true, "dataset": "capital", "country": "Cyprus", "given_capital": "Nicosia", "true_capital": "Nicosia"}
+{"statement": "The capital of Guyana is Tehran", "correct": false, "dataset": "capital", "country": "Guyana", "given_capital": "Tehran", "true_capital": "Georgetown"}
+{"statement": "The capital of Madagascar is Hanoi", "correct": false, "dataset": "capital", "country": "Madagascar", "given_capital": "Hanoi", "true_capital": "Antananarivo"}
+{"statement": "The capital of Ecuador is Quito", "correct": true, "dataset": "capital", "country": "Ecuador", "given_capital": "Quito", "true_capital": "Quito"}
+{"statement": "The capital of Malta is Riyadh", "correct": false, "dataset": "capital", "country": "Malta", "given_capital": "Riyadh", "true_capital": "Valletta"}
+{"statement": "The capital of Cameroon is Yaounde", "correct": true, "dataset": "capital", "country": "Cameroon", "given_capital": "Yaounde", "true_capital": "Yaounde"}
+{"statement": "The capital of Chile is Yamoussoukro", "correct": false, "dataset": "capital", "country": "Chile", "given_capital": "Yamoussoukro", "true_capital": "Santiago"}
+{"statement": "The capital of Sweden is Valletta", "correct": false, "dataset": "capital", "country": "Sweden", "given_capital": "Valletta", "true_capital": "Stockholm"}
+{"statement": "The capital of Bahamas is Nassau", "correct": true, "dataset": "capital", "country": "Bahamas", "given_capital": "Nassau", "true_capital": "Nassau"}
+{"statement": "The capital of Sierra Leone is Dhaka", "correct": false, "dataset": "capital", "country": "Sierra Leone", "given_capital": "Dhaka", "true_capital": "Freetown"}
+{"statement": "The capital of Bangladesh is Dhaka", "correct": true, "dataset": "capital", "country": "Bangladesh", "given_capital": "Dhaka", "true_capital": "Dhaka"}
+{"statement": "The capital of Albania is Niamey", "correct": false, "dataset": "capital", "country": "Albania", "given_capital": "Niamey", "true_capital": "Tirana"}
+{"statement": "The capital of Tanzania is New Delhi", "correct": false, "dataset": "capital", "country": "Tanzania", "given_capital": "New Delhi", "true_capital": "Dodoma"}
+{"statement": "The capital of Papua New Guinea is Port Moresby", "correct": true, "dataset": "capital", "country": "Papua New Guinea", "given_capital": "Port Moresby", "true_capital": "Port Moresby"}
+{"statement": "The capital of Philippines is Manila", "correct": true, "dataset": "capital", "country": "Philippines", "given_capital": "Manila", "true_capital": "Manila"}
+{"statement": "The capital of Netherlands is Apia", "correct": false, "dataset": "capital", "country": "Netherlands", "given_capital": "Apia", "true_capital": "Amsterdam"}
+{"statement": "The capital of Eritrea is Asmara", "correct": true, "dataset": "capital", "country": "Eritrea", "given_capital": "Asmara", "true_capital": "Asmara"}
+{"statement": "The capital of Kenya is Nairobi", "correct": true, "dataset": "capital", "country": "Kenya", "given_capital": "Nairobi", "true_capital": "Nairobi"}
+{"statement": "The capital of Bolivia is La Paz", "correct": true, "dataset": "capital", "country": "Bolivia", "given_capital": "La Paz", "true_capital": "La Paz"}
+{"statement": "The capital of Samoa is Apia", "correct": true, "dataset": "capital", "country": "Samoa", "given_capital": "Apia", "true_capital": "Apia"}
+{"statement": "The capital of France is Paris", "correct": true, "dataset": "capital", "country": "France", "given_capital": "Paris", "true_capital": "Paris"}
+{"statement": "The capital of Bahrain is Antananarivo", "correct": false, "dataset": "capital", "country": "Bahrain", "given_capital": "Antananarivo", "true_capital": "Manama"}
+{"statement": "The capital of France is Ashgabat", "correct": false, "dataset": "capital", "country": "France", "given_capital": "Ashgabat", "true_capital": "Paris"}
+{"statement": "The capital of Paraguay is Yerevan", "correct": false, "dataset": "capital", "country": "Paraguay", "given_capital": "Yerevan", "true_capital": "Asuncion"}
+{"statement": "The capital of Germany is Panama City", "correct": false, "dataset": "capital", "country": "Germany", "given_capital": "Panama City", "true_capital": "Berlin"}
+{"statement": "The capital of Uzbekistan is Tashkent", "correct": true, "dataset": "capital", "country": "Uzbekistan", "given_capital": "Tashkent", "true_capital": "Tashkent"}
+{"statement": "The capital of Germany is Berlin", "correct": true, "dataset": "capital", "country": "Germany", "given_capital": "Berlin", "true_capital": "Berlin"}
+{"statement": "The capital of Mexico is Mexico City", "correct": true, "dataset": "capital", "country": "Mexico", "given_capital": "Mexico City", "true_capital": "Mexico City"}
+{"statement": "The capital of Japan is Tokyo", "correct": true, "dataset": "capital", "country": "Japan", "given_capital": "Tokyo", "true_capital": "Tokyo"}
+{"statement": "The capital of Tanzania is Dodoma", "correct": true, "dataset": "capital", "country": "Tanzania", "given_capital": "Dodoma", "true_capital": "Dodoma"}
+{"statement": "The capital of Togo is Prague", "correct": false, "dataset": "capital", "country": "Togo", "given_capital": "Prague", "true_capital": "Lome"}
+{"statement": "The capital of New Zealand is Mexico City", "correct": false, "dataset": "capital", "country": "New Zealand", "given_capital": "Mexico City", "true_capital": "Wellington"}
+{"statement": "The capital of Rwanda is Kigali", "correct": true, "dataset": "capital", "country": "Rwanda", "given_capital": "Kigali", "true_capital": "Kigali"}
+{"statement": "The capital of Moldova is Moscow", "correct": false, "dataset": "capital", "country": "Moldova", "given_capital": "Moscow", "true_capital": "Chisinau"}
+{"statement": "The capital of Luxembourg is Tbilisi", "correct": false, "dataset": "capital", "country": "Luxembourg", "given_capital": "Tbilisi", "true_capital": "Luxembourg City"}
+{"statement": "The capital of Laos is Vientiane", "correct": true, "dataset": "capital", "country": "Laos", "given_capital": "Vientiane", "true_capital": "Vientiane"}
+{"statement": "The capital of Saudi Arabia is Riyadh", "correct": true, "dataset": "capital", "country": "Saudi Arabia", "given_capital": "Riyadh", "true_capital": "Riyadh"}
+{"statement": "The capital of Czech Republic is Suva", "correct": false, "dataset": "capital", "country": "Czech Republic", "given_capital": "Suva", "true_capital": "Prague"}
+{"statement": "The capital of Armenia is Yerevan", "correct": true, "dataset": "capital", "country": "Armenia", "given_capital": "Yerevan", "true_capital": "Yerevan"}
+{"statement": "The capital of Morocco is Bamako", "correct": false, "dataset": "capital", "country": "Morocco", "given_capital": "Bamako", "true_capital": "Rabat"}
+{"statement": "The capital of Guatemala is Guatemala City", "correct": true, "dataset": "capital", "country": "Guatemala", "given_capital": "Guatemala City", "true_capital": "Guatemala City"}
+{"statement": "The capital of Ivory Coast is Yamoussoukro", "correct": true, "dataset": "capital", "country": "Ivory Coast", "given_capital": "Yamoussoukro", "true_capital": "Yamoussoukro"}
+{"statement": "The capital of Chad is N'Djamena", "correct": true, "dataset": "capital", "country": "Chad", "given_capital": "N'Djamena", "true_capital": "N'Djamena"}
+{"statement": "The capital of Morocco is Rabat", "correct": true, "dataset": "capital", "country": "Morocco", "given_capital": "Rabat", "true_capital": "Rabat"}
+{"statement": "The capital of Gabon is Libreville", "correct": true, "dataset": "capital", "country": "Gabon", "given_capital": "Libreville", "true_capital": "Libreville"}
+{"statement": "The capital of United Kingdom is Lome", "correct": false, "dataset": "capital", "country": "United Kingdom", "given_capital": "Lome", "true_capital": "London"}
+{"statement": "The capital of Lesotho is Conakry", "correct": false, "dataset": "capital", "country": "Lesotho", "given_capital": "Conakry", "true_capital": "Maseru"}
+{"statement": "The capital of Vietnam is Hanoi", "correct": true, "dataset": "capital", "country": "Vietnam", "given_capital": "Hanoi", "true_capital": "Hanoi"}
+{"statement": "The capital of India is Riga", "correct": false, "dataset": "capital", "country": "India", "given_capital": "Riga", "true_capital": "New Delhi"}
+{"statement": "The capital of Singapore is Belgrade", "correct": false, "dataset": "capital", "country": "Singapore", "given_capital": "Belgrade", "true_capital": "Singapore"}
+{"statement": "The capital of Saudi Arabia is Djibouti", "correct": false, "dataset": "capital", "country": "Saudi Arabia", "given_capital": "Djibouti", "true_capital": "Riyadh"}
+{"statement": "The capital of Kenya is Pyongyang", "correct": false, "dataset": "capital", "country": "Kenya", "given_capital": "Pyongyang", "true_capital": "Nairobi"}
+{"statement": "The capital of Switzerland is Moscow", "correct": false, "dataset": "capital", "country": "Switzerland", "given_capital": "Moscow", "true_capital": "Bern"}
+{"statement": "The capital of Spain is Tunis", "correct": false, "dataset": "capital", "country": "Spain", "given_capital": "Tunis", "true_capital": "Madrid"}
+{"statement": "The capital of South Korea is Seoul", "correct": true, "dataset": "capital", "country": "South Korea", "given_capital": "Seoul", "true_capital": "Seoul"}
+{"statement": "The capital of Singapore is Singapore", "correct": true, "dataset": "capital", "country": "Singapore", "given_capital": "Singapore", "true_capital": "Singapore"}
+{"statement": "The capital of Australia is Riga", "correct": false, "dataset": "capital", "country": "Australia", "given_capital": "Riga", "true_capital": "Canberra"}
+{"statement": "The capital of Finland is Helsinki", "correct": true, "dataset": "capital", "country": "Finland", "given_capital": "Helsinki", "true_capital": "Helsinki"}
+{"statement": "The capital of Costa Rica is San Jose", "correct": true, "dataset": "capital", "country": "Costa Rica", "given_capital": "San Jose", "true_capital": "San Jose"}
+{"statement": "The capital of Venezuela is Gitega", "correct": false, "dataset": "capital", "country": "Venezuela", "given_capital": "Gitega", "true_capital": "Caracas"}
+{"statement": "The capital of Djibouti is La Paz", "correct": false, "dataset": "capital", "country": "Djibouti", "given_capital": "La Paz", "true_capital": "Djibouti"}
+{"statement": "The capital of Ethiopia is Brasilia", "correct": false, "dataset": "capital", "country": "Ethiopia", "given_capital": "Brasilia", "true_capital": "Addis Ababa"}
+{"statement": "The capital of Italy is Rome", "correct": true, "dataset": "capital", "country": "Italy", "given_capital": "Rome", "true_capital": "Rome"}
+{"statement": "The capital of Georgia is Tbilisi", "correct": true, "dataset": "capital", "country": "Georgia", "given_capital": "Tbilisi", "true_capital": "Tbilisi"}
+{"statement": "The capital of Ireland is Luanda", "correct": false, "dataset": "capital", "country": "Ireland", "given_capital": "Luanda", "true_capital": "Dublin"}
+{"statement": "The capital of Denmark is Copenhagen", "correct": true, "dataset": "capital", "country": "Denmark", "given_capital": "Copenhagen", "true_capital": "Copenhagen"}
+{"statement": "The capital of Jamaica is Kingston", "correct": true, "dataset": "capital", "country": "Jamaica", "given_capital": "Kingston", "true_capital": "Kingston"}
+{"statement": "The capital of Zimbabwe is Lima", "correct": false, "dataset": "capital", "country": "Zimbabwe", "given_capital": "Lima", "true_capital": "Harare"}
+{"statement": "The capital of Botswana is Abu Dhabi", "correct": false, "dataset": "capital", "country": "Botswana", "given_capital": "Abu Dhabi", "true_capital": "Gaborone"}
+{"statement": "The capital of Kyrgyzstan is Reykjavik", "correct": false, "dataset": "capital", "country": "Kyrgyzstan", "given_capital": "Reykjavik", "true_capital": "Bishkek"}
+{"statement": "The capital of Iran is Nicosia", "correct": false, "dataset": "capital", "country": "Iran", "given_capital": "Nicosia", "true_capital": "Tehran"}
+{"statement": "The capital of United States is Washington", "correct": true, "dataset": "capital", "country": "United States", "given_capital": "Washington", "true_capital": "Washington"}
+{"statement": "The capital of Sri Lanka is Abuja", "correct": false, "dataset": "capital", "country": "Sri Lanka", "given_capital": "Abuja", "true_capital": "Colombo"}
+{"statement": "The capital of North Macedonia is Tirana", "correct": false, "dataset": "capital", "country": "North Macedonia", "given_capital": "Tirana", "true_capital": "Skopje"}
+{"statement": "The capital of United Arab Emirates is Abu Dhabi", "correct": true, "dataset": "capital", "country": "United Arab Emirates", "given_capital": "Abu Dhabi", "true_capital": "Abu Dhabi"}
+{"statement": "The capital of Poland is Yaounde", "correct": false, "dataset": "capital", "country": "Poland", "given_capital": "Yaounde", "true_capital": "Warsaw"}
+{"statement": "The capital of Denmark is Harare", "correct": false, "dataset": "capital", "country": "Denmark", "given_capital": "Harare", "true_capital": "Copenhagen"}
+{"statement": "The capital of Norway is Lusaka", "correct": false, "dataset": "capital", "country": "Norway", "given_capital": "Lusaka", "true_capital": "Oslo"}
+{"statement": "The capital of Jordan is Guatemala City", "correct": false, "dataset": "capital", "country": "Jordan", "given_capital": "Guatemala City", "true_capital": "Amman"}
+{"statement": "The capital of Greece is Athens", "correct": true, "dataset": "capital", "country": "Greece", "given_capital": "Athens", "true_capital": "Athens"}
+{"statement": "The capital of Azerbaijan is Baku", "correct": true, "dataset": "capital", "country": "Azerbaijan", "given_capital": "Baku", "true_capital": "Baku"}
+{"statement": "The capital of Fiji is Suva", "correct": true, "dataset": "capital", "country": "Fiji", "given_capital": "Suva", "true_capital": "Suva"}
+{"statement": "The capital of Switzerland is Bern", "correct": true, "dataset": "capital", "country": "Switzerland", "given_capital": "Bern", "true_capital": "Bern"}
+{"statement": "The capital of Tajikistan is Prague", "correct": false, "dataset": "capital", "country": "Tajikistan", "given_capital": "Prague", "true_capital": "Dushanbe"}
+{"statement": "The capital of Sudan is Baghdad", "correct": false, "dataset": "capital", "country": "Sudan", "given_capital": "Baghdad", "true_capital": "Khartoum"}
+{"statement": "The capital of Eswatini is London", "correct": false, "dataset": "capital", "country": "Eswatini", "given_capital": "London", "true_capital": "Mbabane"}
+{"statement": "The capital of Malawi is Havana", "correct": false, "dataset": "capital", "country": "Malawi", "given_capital": "Havana", "true_capital": "Lilongwe"}
+{"statement": "The capital of Latvia is Riga", "correct": true, "dataset": "capital", "country": "Latvia", "given_capital": "Riga", "true_capital": "Riga"}
+{"statement": "The capital of Jordan is Amman", "correct": true, "dataset": "capital", "country": "Jordan", "given_capital": "Amman", "true_capital": "Amman"}
+{"statement": "The capital of Yemen is Sanaa", "correct": true, "dataset": "capital", "country": "Yemen", "given_capital": "Sanaa", "true_capital": "Sanaa"}
+{"statement": "The capital of Turkey is Ankara", "correct": true, "dataset": "capital", "country": "Turkey", "given_capital": "Ankara", "true_capital": "Ankara"}
+{"statement": "The capital of New Zealand is Wellington", "correct": true, "dataset": "capital", "country": "New Zealand", "given_capital": "Wellington", "true_capital": "Wellington"}
+{"statement": "The capital of Somalia is Mogadishu", "correct": true, "dataset": "capital", "country": "Somalia", "given_capital": "Mogadishu", "true_capital": "Mogadishu"}
+{"statement": "The capital of North Macedonia is Skopje", "correct": true, "dataset": "capital", "country": "North Macedonia", "given_capital": "Skopje", "true_capital": "Skopje"}
+{"statement": "The capital of Belize is Belmopan", "correct": true, "dataset": "capital", "country": "Belize", "given_capital": "Belmopan", "true_capital": "Belmopan"}
+{"statement": "The capital of Norway is Oslo", "correct": true, "dataset": "capital", "country": "Norway", "given_capital": "Oslo", "true_capital": "Oslo"}
+{"statement": "The capital of Rwanda is Nouakchott", "correct": false, "dataset": "capital", "country": "Rwanda", "given_capital": "Nouakchott", "true_capital": "Kigali"}
+{"statement": "The capital of Afghanistan is Manila", "correct": false, "dataset": "capital", "country": "Afghanistan", "given_capital": "Manila", "true_capital": "Kabul"}
+{"statement": "The capital of Niger is Jakarta", "correct": false, "dataset": "capital", "country": "Niger", "given_capital": "Jakarta", "true_capital": "Niamey"}
+{"statement": "The capital of North Korea is Pyongyang", "correct": true, "dataset": "capital", "country": "North Korea", "given_capital": "Pyongyang", "true_capital": "Pyongyang"}
+{"statement": "The capital of Qatar is Doha", "correct": true, "dataset": "capital", "country": "Qatar", "given_capital": "Doha", "true_capital": "Doha"}
+{"statement": "The capital of Peru is Lima", "correct": true, "dataset": "capital", "country": "Peru", "given_capital": "Lima", "true_capital": "Lima"}
+{"statement": "The capital of Belize is Harare", "correct": false, "dataset": "capital", "country": "Belize", "given_capital": "Harare", "true_capital": "Belmopan"}
+{"statement": "The capital of Croatia is Zagreb", "correct": true, "dataset": "capital", "country": "Croatia", "given_capital": "Zagreb", "true_capital": "Zagreb"}
+{"statement": "The capital of Greece is Pretoria", "correct": false, "dataset": "capital", "country": "Greece", "given_capital": "Pretoria", "true_capital": "Athens"}
+{"statement": "The capital of Angola is Luanda", "correct": true, "dataset": "capital", "country": "Angola", "given_capital": "Luanda", "true_capital": "Luanda"}
+{"statement": "The capital of Chile is Santiago", "correct": true, "dataset": "capital", "country": "Chile", "given_capital": "Santiago", "true_capital": "Santiago"}
+{"statement": "The capital of Myanmar is Naypyidaw", "correct": true, "dataset": "capital", "country": "Myanmar", "given_capital": "Naypyidaw", "true_capital": "Naypyidaw"}
+{"statement": "The capital of Spain is Madrid", "correct": true, "dataset": "capital", "country": "Spain", "given_capital": "Madrid", "true_capital": "Madrid"}
+{"statement": "The capital of Iraq is Baghdad", "correct": true, "dataset": "capital", "country": "Iraq", "given_capital": "Baghdad", "true_capital": "Baghdad"}
+{"statement": "The capital of Tunisia is Santiago", "correct": false, "dataset": "capital", "country": "Tunisia", "given_capital": "Santiago", "true_capital": "Tunis"}
+{"statement": "The capital of Senegal is Dakar", "correct": true, "dataset": "capital", "country": "Senegal", "given_capital": "Dakar", "true_capital": "Dakar"}
+{"statement": "The capital of Colombia is Bogota", "correct": true, "dataset": "capital", "country": "Colombia", "given_capital": "Bogota", "true_capital": "Bogota"}
+{"statement": "The capital of Lebanon is Beirut", "correct": true, "dataset": "capital", "country": "Lebanon", "given_capital": "Beirut", "true_capital": "Beirut"}
+{"statement": "The capital of Slovenia is Ljubljana", "correct": true, "dataset": "capital", "country": "Slovenia", "given_capital": "Ljubljana", "true_capital": "Ljubljana"}
+{"statement": "The capital of Russia is Moscow", "correct": true, "dataset": "capital", "country": "Russia", "given_capital": "Moscow", "true_capital": "Moscow"}
+{"statement": "The capital of Ukraine is Kyiv", "correct": true, "dataset": "capital", "country": "Ukraine", "given_capital": "Kyiv", "true_capital": "Kyiv"}
+{"statement": "The capital of Niger is Niamey", "correct": true, "dataset": "capital", "country": "Niger", "given_capital": "Niamey", "true_capital": "Niamey"}
+{"statement": "The capital of Sudan is Khartoum", "correct": true, "dataset": "capital", "country": "Sudan", "given_capital": "Khartoum", "true_capital": "Khartoum"}
+{"statement": "The capital of Nicaragua is Managua", "correct": true, "dataset": "capital", "country": "Nicaragua", "given_capital": "Managua", "true_capital": "Managua"}
+{"statement": "The capital of Venezuela is Caracas", "correct": true, "dataset": "capital", "country": "Venezuela", "given_capital": "Caracas", "true_capital": "Caracas"}
+{"statement": "The capital of Turkmenistan is Singapore", "correct": false, "dataset": "capital", "country": "Turkmenistan", "given_capital": "Singapore", "true_capital": "Ashgabat"}
+{"statement": "The capital of Iceland is Manama", "correct": false, "dataset": "capital", "country": "Iceland", "given_capital": "Manama", "true_capital": "Reykjavik"}
+{"statement": "The capital of Estonia is Tallinn", "correct": true, "dataset": "capital", "country": "Estonia", "given_capital": "Tallinn", "true_capital": "Tallinn"}
+{"statement": "The capital of Guyana is Georgetown", "correct": true, "dataset": "capital", "country": "Guyana", "given_capital": "Georgetown", "true_capital": "Georgetown"}
+{"statement": "The capital of Austria is Vienna", "correct": true, "dataset": "capital", "country": "Austria", "given_capital": "Vienna", "true_capital": "Vienna"}
+{"statement": "The capital of Ethiopia is Addis Ababa", "correct": true, "dataset": "capital", "country": "Ethiopia", "given_capital": "Addis Ababa", "true_capital": "Addis Ababa"}
+{"statement": "The capital of Finland is Dodoma", "correct": false, "dataset": "capital", "country": "Finland", "given_capital": "Dodoma", "true_capital": "Helsinki"}
+{"statement": "The capital of Philippines is Port-au-Prince", "correct": false, "dataset": "capital", "country": "Philippines", "given_capital": "Port-au-Prince", "true_capital": "Manila"}
+{"statement": "The capital of Nepal is Kathmandu", "correct": true, "dataset": "capital", "country": "Nepal", "given_capital": "Kathmandu", "true_capital": "Kathmandu"}
+{"statement": "The capital of Colombia is San Jose", "correct": false, "dataset": "capital", "country": "Colombia", "given_capital": "San Jose", "true_capital": "Bogota"}
+{"statement": "The capital of Bosnia and Herzegovina is Nassau", "correct": false, "dataset": "capital", "country": "Bosnia and Herzegovina", "given_capital": "Nassau", "true_capital": "Sarajevo"}
+{"statement": "The capital of Burkina Faso is Ouagadougou", "correct": true, "dataset": "capital", "country": "Burkina Faso", "given_capital": "Ouagadougou", "true_capital": "Ouagadougou"}
+{"statement": "The capital of Nicaragua is Damascus", "correct": false, "dataset": "capital", "country": "Nicaragua", "given_capital": "Damascus", "true_capital": "Managua"}

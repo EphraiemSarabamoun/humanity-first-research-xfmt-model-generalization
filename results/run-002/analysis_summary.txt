@@ -1,0 +1,27 @@
+# Cross-format error-awareness transfer — rigorous summary
+
+Model: mistralai/Mistral-7B-Instruct-v0.3
+Features: top-50 tokens by |Cohen's d| on arithmetic train; logistic regression.
+Bootstrap: 2000 resamples, percentile 95% CI, seed 42.
+
+## IN-FORMAT (held-out arithmetic test, 20%)
+  AUC-ROC = 0.9658  (95% CI 0.9298-0.9921, n=120)
+
+## CROSS-FORMAT (all capital-city statements)
+  AUC-ROC = 0.9795  (95% CI 0.9610-0.9936, n=300)
+
+## Transfer gap
+  in-format minus cross-format AUC = -0.0137
+
+## Secondary diagnostics
+  capitals-internal AUC (5-fold OOF within capitals) = 0.9962 (95% CI 0.9907-0.9996, n=300)
+  mean P('.')  arithmetic: correct=0.717  incorrect=0.587  (gap=+0.130)
+  mean P('.')  capitals:   correct=0.824  incorrect=0.831  (gap=-0.007)
+
+## Verdict
+  The arithmetic-trained error-awareness classifier transfers strongly to capital-city statements, indicating a largely format-general signal.
+
+## Comparison with published Qwen2.5-7B-Instruct run
+  Qwen in-format AUC = 0.9683 (95% CI 0.9352-0.9928, n=120)
+  Qwen cross-format AUC = 0.6490 (95% CI 0.5834-0.7075, n=300)
+  Qwen capitals-internal AUC = 0.9905 (95% CI 0.9796-0.9980, n=300)

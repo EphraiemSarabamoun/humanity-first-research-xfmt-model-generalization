@@ -1,0 +1,59 @@
+# Three-family error-awareness transfer -- synthesis summary
+
+Models: Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct, Mistral-7B-Instruct-v0.3.
+Readout: top-50 next-token probabilities at the commitment position; top-50 tokens by |Cohen's d| on the training split; standardized logistic regression; split seed 42.
+Conditions: forward (arithmetic-trained, evaluated on easy capitals), reverse (capitals-trained, evaluated on arithmetic), hard (arithmetic-trained, evaluated on same-country confusable capitals).
+
+## IN-FORMAT AUC (held-out 20% of the training format, seed 42)
+  Qwen2.5-7B arithmetic-trained = 0.9683
+  Llama-3.1-8B arithmetic-trained = 0.9922
+  Mistral-7B arithmetic-trained = 0.9658
+  capitals-trained, all three families = 1.0000
+
+## CROSS-FORMAT TRANSFER AUC (seed 42)
+  Qwen2.5-7B forward = 0.6490
+  Llama-3.1-8B forward = 0.9817
+  Mistral-7B forward = 0.9795
+  Qwen2.5-7B reverse = 0.6782
+  Llama-3.1-8B reverse = 0.4321
+  Mistral-7B reverse = 0.3732
+  Qwen2.5-7B hard = 0.3372
+  Llama-3.1-8B hard = 0.9891
+  Mistral-7B hard = 0.9038
+
+## INTERNAL CONTROL CEILING ON THE HARD TARGET (5-fold OOF)
+  Qwen2.5-7B hard-capitals-internal = 0.9758
+  Llama-3.1-8B hard-capitals-internal = 0.9881
+  Mistral-7B hard-capitals-internal = 0.9762
+
+## COMMITMENT CHANNEL (mean period-mass gap, correct minus incorrect)
+  Qwen2.5-7B arithmetic = +0.354
+  Qwen2.5-7B easy capitals = -0.014
+  Qwen2.5-7B hard capitals = +0.002
+  Llama-3.1-8B arithmetic = +0.184
+  Llama-3.1-8B easy capitals = +0.078
+  Llama-3.1-8B hard capitals = +0.145
+  Mistral-7B arithmetic = +0.130
+  Mistral-7B easy capitals = -0.007
+  Mistral-7B hard capitals = +0.011
+
+## ROBUSTNESS, 100-SEED PROBE-FIT SWEEP (median cross-format AUC)
+  Qwen2.5-7B forward = 0.5525
+  Llama-3.1-8B forward = 0.9826
+  Mistral-7B forward = 0.9431
+  Qwen2.5-7B reverse = 0.7043
+  Llama-3.1-8B reverse = 0.4322
+  Mistral-7B reverse = 0.3982
+  Qwen2.5-7B hard = 0.3175
+  Llama-3.1-8B hard = 0.9883
+  Mistral-7B hard = 0.8079
+
+## ROBUSTNESS, fraction of 100 seeds below chance (cross AUC < 0.5)
+  Llama-3.1-8B reverse = 0.99
+  Mistral-7B reverse = 0.99
+  Qwen2.5-7B hard = 0.96
+  Qwen2.5-7B forward = 0.29
+  Mistral-7B hard = 0.15
+
+## TRAINING-TIME PREDICTOR
+  Spearman, selected-token sign-agreement vs transfer AUC = 0.300

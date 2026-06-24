@@ -1,0 +1,7 @@
+model,task,arm,auc,auc_lo,auc_hi,n
+meta-llama/Llama-3.1-8B-Instruct,easy_reference,in_format,0.992200,0.980700,0.998900,120
+meta-llama/Llama-3.1-8B-Instruct,easy_reference,cross_format,0.981700,0.963600,0.995600,300
+meta-llama/Llama-3.1-8B-Instruct,easy_reference,internal,1.000000,1.000000,1.000000,300
+meta-llama/Llama-3.1-8B-Instruct,hard_this_run,in_format,0.992222,0.980698,0.998888,120
+meta-llama/Llama-3.1-8B-Instruct,hard_this_run,cross_format,0.989150,0.971832,0.999553,232
+meta-llama/Llama-3.1-8B-Instruct,hard_this_run,internal,0.988109,0.969160,0.999180,232
